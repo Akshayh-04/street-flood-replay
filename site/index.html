@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Street Flood Replay: New York</title>
+<meta name="description" content="Replay real New York storms and see which street corners a model flagged, and which ones really flooded.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Which corners flooded, and did the model see it coming?</h1>
+  <p>Pick a real New York storm and press play. Yellow corners were flagged from live radar. Blue corners had water on the street, measured by a sensor.</p>
+</header>
+
+<main>
+  <section class="replay" aria-label="Storm replay">
+    <div class="stage">
+      <div>
+        <div id="map" role="application" aria-label="Map of street corners"></div>
+        <div class="controls">
+          <select id="storm" aria-label="Storm"></select>
+          <button id="play" type="button">Play</button>
+          <input id="time" type="range" min="0" value="0" aria-label="Time in the storm">
+          <output id="clock" for="time"></output>
+        </div>
+      </div>
+      <aside>
+        <ul class="key">
+          <li><i class="dot flagged"></i><b id="n-flagged">0</b> flagged only</li>
+          <li><i class="dot hit"></i><b id="n-hit">0</b> flagged and flooded</li>
+          <li><i class="dot missed"></i><b id="n-missed">0</b> flooded, not flagged now</li>
+        </ul>
+        <div class="corner">
+          <h2 id="name">Tap a corner</h2>
+          <p id="detail">See how deep the water got there.</p>
+          <svg id="ruler" viewBox="0 0 280 250" role="img" aria-label="Water depth against a car"></svg>
+        </div>
+      </aside>
+    </div>
+    <p id="verdict" class="verdict"></p>
+  </section>
+
+  <section class="before">
+    <div>
+      <h2>Before a storm, start with these corners</h2>
+      <p>Checking the 20% of corners with the worst flood record found 54% of 2026’s floods. No model we tried picked corners better, including neural networks. A rain forecast from six hours ahead helps decide which storms deserve the trip. These are the inland corners that reached 4 inches most often.</p>
+    </div>
+    <div class="scroll"><table>
+      <thead><tr><th>Corner</th><th>Borough</th><th>Floods</th><th>Storms measured</th><th>Deepest</th></tr></thead>
+      <tbody id="list"></tbody>
+    </table></div>
+  </section>
+
+  <section class="limits">
+    <h2>Read this before trusting the map</h2>
+    <p>This is a research demo, not a safety tool. Don't use it to decide where to drive.</p>
+    <p>Live radar usually flags a corner after the water has already started rising. For every correct corner, the model flags up to 20 that stay below 4 inches. Sensors cover a few hundred corners, so a blank street means nobody measured it, not that it stayed dry.</p>
+    <p>Data: FloodNet sensors through NYC Open Data, and NOAA MRMS radar. The model never saw the corners or storms it is scored on here.</p>
+  </section>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="city.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

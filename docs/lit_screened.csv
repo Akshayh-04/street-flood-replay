@@ -1,0 +1,778 @@
+theme,title,year,doi,cited
+prediction,Training Machine Learning Surrogate Models From a High‐Fidelity Physics‐Based Model: Application for Real‐Time Street‐Scale Flood Prediction in an Urban Coastal Community,2020,https://doi.org/10.1029/2019wr027038,225
+disagree,"A Graph-Augmented Spatio-Temporal Forecasting Framework with a Hybrid Coati–Osprey Synergistic Optimization Algorithm (COSOA) for Energy-Aware, Flood-Resilient Real-Time Control of Urban Drainage Networks under Rainfall Uncertainty",2026,https://doi.org/10.25258/ijddt.16.67s.119,0
+disagree,Random forest and spatial cross-validation performance in predicting species abundance distributions,2024,https://doi.org/10.1186/s40068-024-00352-9,98
+prediction,A Spatiotemporal Deep Learning Approach for Urban Pluvial Flood Forecasting with Multi-Source Data,2023,https://doi.org/10.3390/w15091760,67
+prediction,A hybridized model based on neural network and swarm intelligence-grey wolf algorithm for spatial prediction of urban flood-inundation,2021,https://doi.org/10.1016/j.jhydrol.2021.126854,74
+use,Integration of Heterogeneous Sensor Systems for Disaster Responses in Smart Cities: Flooding as an Example,2023,https://doi.org/10.3390/ijgi12070279,33
+use,ASSESSMENT OF TRAFFIC DISRUPTION CAUSED BY URBAN FLOODING,2020,https://doi.org/10.2495/friar200121,0
+prediction,MobRISK: a model for assessing the exposure of road users to flash flood events,2017,https://doi.org/10.5194/nhess-17-1631-2017,43
+use,"Vehicle-Related Flood Fatalities in Texas, 1959–2019",2020,https://doi.org/10.3390/w12102884,35
+prediction,Graph spiking neural network for advanced urban flood risk assessment,2024,https://doi.org/10.1016/j.isci.2024.111037,15
+use,The impact of flooding on road transport: A depth-disruption function,2017,https://doi.org/10.1016/j.trd.2017.06.020,873
+use,"Beyond ‘flood hotspots’: Modelling emergency service accessibility during flooding in York, UK",2017,https://doi.org/10.1016/j.jhydrol.2016.12.013,244
+prediction,Real-Time Early Warning System Design for Pluvial Flash Floods—A Review,2018,https://doi.org/10.3390/s18072255,204
+data,Validation of Urban Flood Inundation Models Applied Using Nationally Available Data Sets: Novel Analyses of Observed High Water Information,2021,https://doi.org/10.1061/(asce)he.1943-5584.0002129,21
+causes,Comparison of the impacts of urban development and climate change on exposing European cities to pluvial flooding,2017,https://doi.org/10.5194/hess-21-4131-2017,301
+data,Detection and Estimation of Inundation and Associated Risks Using Traffic and Monitoring Cameras and Image Processing Under Extreme Flooding Conditions,2020,https://doi.org/10.5281/zenodo.4270673,1
+data,"FloodNet: Low‐Cost Ultrasonic Sensors for Real‐Time Measurement of Hyperlocal, Street‐Level Floods in New York City",2024,https://doi.org/10.1029/2023wr036806,80
+causes,Hydraulic efficiency of road drainage inlets for storm drainage system under clogging effect,2016,https://doi.org/10.2495/uw160241,17
+data,The use of crowdsourced social media data to improve flood forecasting,2023,https://doi.org/10.1016/j.jhydrol.2023.129703,55
+causes,How does increasing impervious surfaces affect urban flooding in response to climate variability?,2020,https://doi.org/10.1016/j.ecolind.2020.106774,211
+data,Uncovering the Drivers of Urban Flood Reports: An Environmental and Socioeconomic Analysis Using 311 Data,2025,https://doi.org/10.3390/w17213178,2
+causes,Dynamic Evaluation of Sewer Capacity for Street Flow Modelling During Urban Pluvial Floods,2026,https://doi.org/10.3390/engproc2026135031,0
+prediction,Urban pluvial flood prediction: a case study evaluating radar rainfall nowcasts and numerical weather prediction models as model inputs,2016,https://doi.org/10.2166/wst.2016.474,38
+causes,Does nonstationarity in rainfall require nonstationary intensity–duration–frequency curves?,2017,https://doi.org/10.5194/hess-21-6461-2017,160
+use,Impact Assessment of Urban Flood on Traffic Disruption using Rainfall–Depth–Vehicle Speed Relationship,2020,https://doi.org/10.3390/w12040926,67
+causes,A methodical framework for analysing the cause of urban pluvial flooding in a hillside settlement,2019,https://doi.org/10.2166/wst.2019.181,8
+prediction,Predicting road flooding risk with crowdsourced reports and fine-grained traffic data,2023,https://doi.org/10.1007/s43762-023-00082-1,41
+data,"Low cost, multiscale and multi-sensor application for flooded area mapping",2018,https://doi.org/10.5194/nhess-18-1493-2018,75
+causes,Urban Flood Simulation Using Synthetic Storm Drain Networks,2017,https://doi.org/10.3390/w9120925,65
+disagree,Urban Flood Modeling: Uncertainty Quantification and Physics‐Informed Gaussian Processes Regression Forecasting,2023,https://doi.org/10.1029/2022wr033939,45
+prediction,A Hybrid Model for Fast and Probabilistic Urban Pluvial Flood Prediction,2020,https://doi.org/10.1029/2019wr025128,102
+use,Flood Prevention and Emergency Response System Powered by Google Earth Engine,2018,https://doi.org/10.3390/rs10081283,82
+causes,Optimizing Impervious Surface Distribution and Rainwater Harvesting for Urban Flood Resilience in Semi-Arid Regions,2025,https://doi.org/10.3390/urbansci9120523,6
+data,"Assessing Trustworthiness of Crowdsourced Flood Incident Reports Using Waze Data: A Norfolk, Virginia Case Study",2021,https://doi.org/10.1177/03611981211031212,24
+prediction,Designing an inundation monitoring and real-time urban flood forecasting system: a synthetic study,2026,https://doi.org/10.1016/j.jhydrol.2026.135520,3
+data,Hydrodynamics of long-duration urban floods: experiments and numerical modelling,2016,https://doi.org/10.5194/nhess-16-1413-2016,70
+use,Flood and Flash Flood Geo-Hazards in Malaysia,2018,https://doi.org/10.14419/ijet.v7i4.35.23103,89
+prediction,Enhancement of low-fidelity flood inundation mapping through surrogate modeling,2025,https://doi.org/10.22541/essoar.176218121.12875584/v1,0
+prediction,Field-theory inspired physics-informed graph neural network for reliable traffic flow prediction under urban flooding,2025,https://doi.org/10.1016/j.ress.2025.111487,32
+causes,Sustainable Catchment-Wide Flood Management: A Review of the Terminology and Application of Sustainable Catchment Flood Management Techniques in the UK,2022,https://doi.org/10.3390/w14081204,40
+disagree,The future of Earth observation in hydrology,2017,https://doi.org/10.5194/hess-21-3879-2017,624
+causes,Urban pluvial flood modelling in the absence of sewer drainage network data: A physics-based approach,2024,https://doi.org/10.1016/j.jhydrol.2024.131043,89
+causes,"Drivers of basement flooding: Rainfall intensity and infrastructure impacts in Trelleborg, Sweden",2026,https://doi.org/10.1016/j.ejrh.2026.103512,1
+prediction,Advancing Real-time Urban Flood Prediction through the Integration of Hydrodynamic Modeling and Spatiotemporal Machine Learning,2026,https://doi.org/10.18130/9fy3-va43,0
+prediction,Flood Forecasting and Warning System Structures: Procedure and Application to a Small Urban Stream in South Korea,2019,https://doi.org/10.3390/w11081571,28
+prediction,Analyzing Spatio-Temporal Graph Neural Networks to Predict Urban Flooding on Unstructured Mesh,2025,https://doi.org/10.1109/bigdata66926.2025.11400826,1
+disagree,Enhancing Urban Flood Forecasting: Integrating Weather Forecasts and Hydrological Models,2024,https://doi.org/10.3390/w16142004,3
+use,Stability analysis of roadbed under flood scouring,2024,https://doi.org/10.1038/s41598-024-54765-8,10
+data,Flooding Urban Landscapes: Analysis Using Combined Hydrodynamic and Hydrologic Modeling Approaches,2020,https://doi.org/10.3390/w12071986,57
+prediction,Bridging Flood Sensing and Traffic State Estimation for Roadside Flood Sensor Placement: A Bayesian Network-based Approach,2026,https://doi.org/10.24251/hicss.2026.220,0
+causes,Rainfall Intensity-Duration-Frequency Relationships: A Robust Foundation for Urban Decision-Making and Flood Management: A Case Study,2024,https://doi.org/10.3808/jeil.202400131,11
+causes,"Optimal Preventive Maintenance, Repair, and Replacement Program for Catch Basins to Reduce Urban Flooding: Integrating Agent-Based Modeling and Monte Carlo Simulation",2023,https://doi.org/10.3390/su15118527,20
+causes,An Efficient GPU Implementation of a Coupled Overland-Sewer Hydraulic Model with Pollutant Transport,2021,https://doi.org/10.3390/hydrology8040146,39
+prediction,Urban flood prediction and mapping using Machine Learning and Deep Learning,2026,https://doi.org/10.71573/ej8x0b21,0
+data,"First comes the river, then comes the conflict? A qualitative comparative analysis of flood-related political unrest",2020,https://doi.org/10.1177/0022343320966783,87
+prediction,"The State of the Art in Deep Learning Applications, Challenges, and Future Prospects: A Comprehensive Review of Flood Forecasting and Management",2023,https://doi.org/10.3390/su151310543,262
+causes,Spatial Characteristics of Urban Flood Hazard Potential in Seoul: The Influence of Extreme Precipitation and Impervious Surfaces,2025,https://doi.org/10.21189/jkugs.28.3.6,0
+disagree,A Comparative Assessment of Regular and Spatial Cross-Validation in Subfield Machine Learning Prediction of Maize Yield from Sentinel-2 Phenology,2025,https://doi.org/10.3390/eng6100270,28
+prediction,Comparison of a radar tracking and station based nowcasting of rainfall,2017,https://doi.org/10.15488/3659,0
+use,Modeling the traffic disruption caused by pluvial flash flood on intra‐urban road network,2018,https://doi.org/10.1111/tgis.12311,44
+causes,Impact of Grated Inlet Clogging on Urban Pluvial Flooding,2025,https://doi.org/10.3390/hydrology12090231,4
+use,Causal Pathways of Flood Related River Drowning Deaths in Australia,2017,https://doi.org/10.1371/currents.dis.001072490b201118f0f689c0fbe7d437,52
+causes,Pluvial flooding in urban areas across the European continent,2019,https://doi.org/10.5937/gp23-23508,58
+use,AI-Assisted Urban Flood Prevention Services Decision-Making Framework With Multi-Dimensional Data Fusion via Govern-Intranet,2025,https://doi.org/10.4018/ijwsr.375425,3
+prediction,Rapid Flood Inundation Forecast Using Fourier Neural Operator,2023,https://doi.org/10.1109/iccvw60793.2023.00401,48
+use,A Situation-Based Analysis of Flash Flood Fatalities in the United States,2017,https://doi.org/10.1175/bams-d-15-00276.1,147
+use,An ethical decision-making framework with serious gaming: a smart water case study on flooding,2021,https://doi.org/10.2166/hydro.2021.097,66
+data,Building level flood exposure analysis using a hydrodynamic model,2022,https://doi.org/10.1016/j.envsoft.2022.105490,54
+prediction,HydroGraphNet: A Knowledge-Augmented Graph Neural Network for Sustainable Urban Flood Prediction and Smart Drainage Management,2026,https://doi.org/10.1109/netcrypt70801.2026.11822774,0
+causes,"Critical Rainfall Thresholds as a Tool for Urban Flood Identification in Attica Region, Greece",2022,https://doi.org/10.3390/atmos13050698,8
+causes,Modelling urban sewer flooding and quantitative microbial risk assessment: A critical review,2022,https://doi.org/10.1111/jfr3.12844,48
+causes,Integrating Urban Expansion and Flood Risk: A Spatial Assessment of Impervious Surface Growth and Floodplain Exposure in Mecklenburg County (2011–2021),2025,https://doi.org/10.1002/wwp2.70052,12
+prediction,"Urban pluvial flooding prediction by machine learning approaches – a case study of Shenzhen city, China",2020,https://doi.org/10.1016/j.advwatres.2020.103719,177
+use,Horizontal 2D flood simulation on flooding and vehicle stability at car accidents,2022,https://doi.org/10.3850/iahr-39wc2521711920221467,0
+data,Mikha-511: An open-source reference implementation and degradation-stratified benchmark for flooded-road detection on public traffic-camera imagery,2026,https://doi.org/10.5281/zenodo.22648105,0
+causes,Impact of urban drainage system malfunctions on pluvial flooding – Peri-urban study site in Austria,2025,https://doi.org/10.1016/j.ejrh.2025.102592,22
+prediction,"AI-Driven Early Warning Systems for Flash Floods Using Satellite Imagery: A GeoAI-Based Framework for Real-Time Flash Flood Prediction, Risk Reduction and the Future of Intelligent Disaster Management",2026,https://doi.org/10.5281/zenodo.23400718,0
+use,Near-Real-Time Flood Forecasting Based on Satellite Precipitation Products,2019,https://doi.org/10.3390/rs11030252,91
+causes,GIS Framework for Spatiotemporal Mapping of Urban Flooding,2019,https://doi.org/10.3390/geosciences9020077,40
+prediction,Comparative Evaluation of Deep Learning Models for Urban Flood Forecasting,2026,https://doi.org/10.3390/w18202549,0
+disagree,Accounting for Spatial Autocorrelation in Algorithm-Driven Hedonic Models: A Spatial Cross-Validation Approach,2022,https://doi.org/10.1007/s11146-022-09915-y,82
+prediction,Recent advances and future challenges in urban pluvial flood modelling,2025,https://doi.org/10.1080/1573062x.2024.2446528,83
+prediction,The role of deep learning in urban water management: A critical review,2022,https://doi.org/10.1016/j.watres.2022.118973,536
+disagree,A Flood Forecasting Framework Coupling a High Resolution WRF Ensemble With an Urban Hydrologic Model,2022,https://doi.org/10.3389/feart.2022.883842,30
+use,GPU-accelerated city-scale urban flood forecasting for real-time decision-making,2026,https://doi.org/10.1038/s44304-026-00190-y,6
+causes,ESTIMATION OF HYDRAULIC EFFICIENCY LOSS IN STORM DRAIN INLETS DUE TO SURFACE CLOGGING OF TJEIR GRATES,2025,https://doi.org/10.52152/d11440,1
+prediction,Predicting combined tidal and pluvial flood inundation using a machine learning surrogate model,2022,https://doi.org/10.1016/j.ejrh.2022.101087,80
+causes,Integrated Infiltration Runoff Drainage Assessment for Urban Pluvial Flooding at a Campus Scale in a Tropical Environment,2026,https://doi.org/10.21831/inersia.v22i1.96113,1
+data,Estimating the likelihood of roadway pluvial flood based on crowdsourced traffic data and depression-based DEM analysis,2023,https://doi.org/10.5194/nhess-23-1-2023,37
+disagree,Ensemble Radar-Based Rainfall Forecasts for Urban Hydrological Applications,2018,https://doi.org/10.3390/geosciences8080297,21
+prediction,An Operational Flash Flood Early Warning System for the Kingdom of SaudiArabia,2026,https://doi.org/10.5194/egusphere-egu26-6332,0
+use,Disruption and adaptation of urban transport networks from flooding,2016,https://doi.org/10.1051/e3sconf/20160707006,36
+data,A review of recent advances in urban flood research,2023,https://doi.org/10.1016/j.wasec.2023.100141,291
+prediction,Transformer-based Spatio-Temporal Deep Learning Framework for Real-Time Urban Flood Early Warning and Risk Prediction,2026,https://doi.org/10.1109/icima68728.2026.11564340,0
+use,Emergency flood bulletins for Cyclones Idai and Kenneth: A critical evaluation of the use of global flood forecasts for international humanitarian preparedness and response,2020,https://doi.org/10.1016/j.ijdrr.2020.101811,125
+prediction,"Impact of Sea-Level Rise on Roadway Flooding in the Hampton Roads Region, Virginia",2017,https://doi.org/10.1061/(asce)is.1943-555x.0000397,53
+prediction,Comparison of design alternatives for real-time urban flood prediction using field-measured flood-depth data,2026,https://doi.org/10.1038/s41598-026-79713-6,0
+use,Artificial Intelligence in Flood Disaster Early Warning: False Alarms and Missed Alarms-Formation Mechanisms and Governance Pathways,2026,https://doi.org/10.70767/ijetr.v3i8.1332,0
+prediction,Graph Neural Networks for Spatial-Temporal Modeling of Urban Flooding using IoT-Generated Topology Data,2025,https://doi.org/10.1109/netcrypt65877.2025.11102430,4
+use,A combined stability function to quantify flood risks to pedestrians and vehicle occupants,2023,https://doi.org/10.1016/j.scitotenv.2023.168237,42
+disagree,Assessing the performance of spatial cross-validation approaches for models of spatially structured data,2023,https://doi.org/10.48550/arxiv.2303.07334,64
+data,Hyper-resolution monitoring of urban flooding with social media and crowdsourcing data,2017,https://doi.org/10.1016/j.cageo.2017.11.008,255
+prediction,Evaluating urban flood risk using hybrid method of TOPSIS and machine learning,2021,https://doi.org/10.1016/j.ijdrr.2021.102614,346
+use,Impact and Mitigation Strategies for Flash Floods Occurrence towards Vehicle Instabilities,2020,https://doi.org/10.5772/intechopen.92731,10
+causes,Urbanization impacts on flood risks based on urban growth data and coupled flood models,2021,https://doi.org/10.1007/s11069-020-04480-0,545
+data,EUFF (EUropean Flood Fatalities): A European flood fatalities database since 1980,2020,https://doi.org/10.5194/essd-2020-154,3
+causes,Urban Floods: Linking the Overloading of a Storm Water Sewer System to Precipitation Parameters,2020,https://doi.org/10.3390/hydrology7020035,42
+causes,Evaluating the Effects of Low Impact Development Practices on Urban Flooding under Different Rainfall Intensities,2017,https://doi.org/10.3390/w9070548,104
+prediction,"Application of graph neural networks to forecast urban flood events: the case study of the 2013 flood of the Bow River, Calgary, Canada",2024,https://doi.org/10.1080/15715124.2024.2329243,13
+causes,U-FLOOD – Topographic deep learning for predicting urban pluvial flood water depth,2021,https://doi.org/10.1016/j.jhydrol.2021.126898,280
+disagree,Pluvial flood forecasting in urban data-scarce regions: Influence of rainfall spatio-temporal data (in)accuracy on decision-making,2020,https://doi.org/10.5194/egusphere-egu2020-9492,1
+use,Assessing the knock-on effects of flooding on road transportation,2019,https://doi.org/10.1016/j.jenvman.2019.05.013,133
+data,Modelling Pluvial Flooding in Urban Areas Coupling the Models Iber and SWMM,2020,https://doi.org/10.3390/w12092647,134
+use,When floods hit the road: Resilience to flood-related traffic disruption in the San Francisco Bay Area and beyond,2020,https://doi.org/10.1126/sciadv.aba2423,177
+prediction,Detection of Urban Flood Inundation from Traffic Images Using Deep Learning Methods,2023,https://doi.org/10.1007/s11269-023-03669-9,80
+use,"Analysis of the Man-Made Causes of Shiraz Flash Flood: Iran, 2019",2020,https://doi.org/10.1017/s1049023x20000795,17
+disagree,Choosing blocks for spatial cross-validation: lessons from a marine remote sensing case study,2025,https://doi.org/10.3389/frsen.2025.1531097,110
+use,An operational procedure for rapid flood risk assessment in Europe,2017,https://doi.org/10.5194/nhess-17-1111-2017,136
+causes,Disaggregation of future GCMs to generate IDF curves for the assessment of urban floods,2021,https://doi.org/10.2166/wcc.2021.241,25
+prediction,"A Systematic Review of Urban Flood Susceptibility Mapping: Remote Sensing, Machine Learning, and Other Modeling Approaches",2025,https://doi.org/10.3390/rs17030524,199
+data,"Bridging Social and Physical Dimensions of Urban Coastal Flooding: Engagement Practices, Reporting Dynamics, and Infrastructure Sensitivity",2026,https://doi.org/10.18130/7agz-0y77,0
+causes,Integrated Modeling of Storm Drain and Natural Channel Networks for Real-time Flash Flood Forecasting and Stormwater Planning and Management in Large Urban Areas,2017,https://doi.org/10.13140/rg.2.2.32745.13920,1
+data,Exploring infiltration effects on coastal urban flooding: Insights from nuisance to extreme events using 2D/1D hydrodynamic modeling and crowdsourced flood reports,2025,https://doi.org/10.1016/j.scitotenv.2025.178908,18
+causes,Urbanizing the floodplain: global changes of imperviousness in flood-prone areas,2022,https://doi.org/10.1088/1748-9326/ac9197,156
+disagree,Evaluating the accuracy of equivalent-source predictions using cross-validation,2020,https://doi.org/10.5194/egusphere-egu2020-15729,1
+prediction,"Spatiotemporal Graph Neural Networks and Digital Twins for Urban Drainage Networks: Predictive Inundation, Critical-Node Detection, And Infrastructure Prioritization",2025,https://doi.org/10.63125/awvjew66,39
+data,An Operational Method for Flood Directive Implementation in Ungauged Urban Areas,2018,https://doi.org/10.3390/hydrology5020024,207
+causes,"Blockage at cross-drainage hydraulic structures – Advances, challenges and opportunities",2024,https://doi.org/10.1016/j.heliyon.2024.e35786,27
+prediction,Regional Flood Inundation Nowcast Using Double-Encoder Transformer,2025,https://doi.org/10.5194/egusphere-egu24-16762,0
+prediction,Multi-Source Data Fusion and Intelligent Flood Risk Prediction for Urban Drainage Networks Based on Graph Neural Networks,2025,https://doi.org/10.1109/cbase67452.2025.11335476,2
+causes,Urbanization Further Intensifies Short‐Duration Rainfall Extremes in a Warmer Climate,2024,https://doi.org/10.1029/2024gl108565,63
+use,Flood modelling and flood decision making: a scoping review of the progress of flood technologies and applications,2026,https://doi.org/10.3389/frwa.2026.1812334,1
+use,Investigating the Effects of Pluvial Flooding and Climate Change on Traffic Flows in Barcelona and Bristol,2020,https://doi.org/10.3390/su12062330,58
+prediction,Flood Detection in Urban Areas Using Satellite Imagery and Machine Learning,2022,https://doi.org/10.3390/w14071140,200
+use,The FLASH Project: Improving the Tools for Flash Flood Monitoring and Prediction across the United States,2017,https://doi.org/10.1175/bams-d-15-00247.1,237
+causes,Assessing Surface Drainage Efficiency in Urban Pluvial Flood Hazard and Risk Mitigation: A Case Study of Braunschweig City,2025,https://doi.org/10.5194/egusphere-egu24-3076,2
+prediction,Data‐driven flood emulation: Speeding up urban flood predictions by deep convolutional neural networks,2020,https://doi.org/10.1111/jfr3.12684,298
+causes,Urban flooding and sewer inundation on the University of Louisville Belknap campus.,2016,https://doi.org/10.18297/etd/2462,1
+data,Towards development of a roadway flood severity index,2024,https://doi.org/10.1016/j.trip.2024.101218,9
+causes,Experimental Study on the Inlet Discharge Capacity under Different Clogging Conditions,2021,https://doi.org/10.3390/w13060826,31
+use,Inventing a robust road-vehicle flood level monitoring device for disaster mitigation,2023,https://doi.org/10.1016/j.heliyon.2023.e20784,7
+prediction,Integrated Flood Forecasting and Warning System against Flash Rainfall in the Small-Scaled Urban Stream,2020,https://doi.org/10.3390/atmos11090971,50
+data,Flood Forecasting System Based on Integrated Big and Crowdsource Data by Using Machine Learning Techniques,2020,https://doi.org/10.1109/access.2019.2963819,182
+disagree,Revolutionizing the future of hydrological science: Impact of machine learning and deep learning amidst emerging explainable AI and transfer learning,2024,https://doi.org/10.1016/j.acags.2024.100206,111
+disagree,Operational and emerging capabilities for surface water flood forecasting,2021,https://doi.org/10.1002/wat2.1517,115
+use,Integration of Stability Functions Into a Transport Flood Risk Modelling Framework,2025,https://doi.org/10.1111/jfr3.70154,5
+data,Flooding Impacts on Road and Rail Infrastructure in Urban Areas,2026,https://doi.org/10.4018/979-8-3373-9908-9.ch018,0
+disagree,Dealing with clustered samples for assessing map accuracy by cross-validation,2022,https://doi.org/10.1016/j.ecoinf.2022.101665,160
+prediction,Explainable Urban Flood Prediction by Explainable Spatio-Temporal Graph Neural Network with Interpretable Risk Alerts,2026,https://doi.org/10.1109/icicit69063.2026.11634177,0
+causes,Surface to sewer flow exchange through circular inlets during urban flood conditions,2018,https://doi.org/10.2166/hydro.2018.127,70
+causes,Urban pluvial flooding and stormwater management: A contemporary review of China’s challenges and “sponge cities” strategy,2017,https://doi.org/10.1016/j.envsci.2017.11.016,558
+causes,Urban Flood Analysis in Ungauged Drainage Basin Using Short-Term and High-Resolution Remotely Sensed Rainfall Records,2021,https://doi.org/10.3390/rs13112204,9
+causes,Inorganic Nitrogen Production and Removal along the Sediment Gradient of a Stormwater Infiltration Basin,2021,https://doi.org/10.3390/w13030320,10
+data,Laboratory modelling of urban flooding,2022,https://doi.org/10.1038/s41597-022-01282-w,20
+data,Improving flood detection with large-scale dashboard camera data,2026,https://doi.org/10.1038/s41467-026-75938-1,4
+prediction,Optimisation of rainfall-runoff modelling for urban flood management with ensemble radar nowcasts,2016,https://doi.org/10.15480/882.3436,0
+disagree,Uncertainty-aware pluvial flood forecasting and decision support in data scarce urban areas,2026,https://doi.org/10.4233/uuid:3761b00e-c24b-4782-b25a-e13f69e8a706,0
+data,Dual-Purpose and Low-Cost IoT-Based Sensor Network for Real-Time Rainfall and Urban Flood Monitoring,2025,https://doi.org/10.1109/jiot.2025.3636404,7
+prediction,Urban Flood-Risk Assessment: Integration of Decision-Making and Machine Learning,2022,https://doi.org/10.3390/su14084483,151
+causes,Urban flood modeling with a novel coupling method of surface and sewer hydrodynamic processes,2024,https://doi.org/10.2166/wst.2024.172,15
+data,Application of Deep Learning on UAV-Based Aerial Images for Flood Detection,2021,https://doi.org/10.3390/smartcities4030065,148
+use,LITE Flood: Simple GIS-Based Mapping Approach for Real-Time Redelineation of Multifrequency Floods,2017,https://doi.org/10.1061/(asce)nh.1527-6996.0000238,11
+use,Flood Impact to Urban Transport Networks Considering the Flooding Propagation,2023,https://doi.org/10.5194/egusphere-egu23-6611,0
+prediction,PREDICTION OF ROAD FLOODING WATER LEVEL USING RAIN FALL AND LIMITED INFORMATION FROM FLOODING SENSOR,2024,https://doi.org/10.2208/jscejj.23-22013,0
+use,"Intelligent Urban Flood Management Using Real-Time Forecasting, Multi-Objective Optimization, and Adaptive Pump Operation",2025,https://doi.org/10.3390/smartcities8030091,17
+prediction,Development of a Deep Learning-Based Flooding Region Segmentation Model for Recognizing Urban Flooding Situations,2024,https://doi.org/10.3390/su162411041,10
+prediction,Managing a road as a river to mitigate the impact of urban flash floods,2022,https://doi.org/10.1111/jfr3.12849,16
+data,"Predicting real-time roadway pluvial flood risk: A hybrid machine learning approach coupling a graph-based flood spreading model, historical vulnerabilities, and Waze data",2024,https://doi.org/10.1016/j.jhydrol.2024.131406,22
+causes,An XGBoost-SHAP framework for identifying key drivers of urban flooding and developing targeted mitigation strategies,2025,https://doi.org/10.1016/j.ecolind.2025.113579,101
+disagree,"A systematic review of flood prediction (2018–2025): Flood categories, input features, and Machine Learning, Deep Learning and hybrid approaches",2026,https://doi.org/10.1016/j.wsee.2026.03.002,9
+use,Driving into Danger: Perception and Communication of Flash-Flood Risk,2020,https://doi.org/10.1175/wcas-d-19-0082.1,21
+use,Knowledge graphs to support real‐time flood impact evaluation,2022,https://doi.org/10.1002/aaai.12035,36
+causes,"Modelling Infiltration Process, Overland Flow and Sewer System Interactions for Urban Flood Mitigation",2021,https://doi.org/10.3390/w13152028,28
+prediction,Numerical Modeling of Flash Flood Risk Mitigation and Operational Warning in Urban Areas,2022,https://doi.org/10.3390/w14162494,19
+data,A Bayesian Spatial Model to Correct Under-Reporting in Urban Crowdsourcing,2024,https://doi.org/10.1609/aaai.v38i20.30190,27
+use,Integrating urban traffic models with coastal flood maps to quantify the resilience of traffic systems to episodic coastal flooding,2021,https://doi.org/10.1016/j.mex.2021.101483,13
+data,Integrated Simulation-based Calibration and Validation Framework for Urban Flood Prediction,2026,https://doi.org/10.23023/jpt.2026.14.1.022,0
+prediction,An exposure-aware graph neural network for peak flood depth prediction in New Jersey urban watersheds,2026,https://doi.org/10.1016/j.ejrh.2026.104041,0
+prediction,"A comparison of machine learning surrogate models of street-scale flooding in Norfolk, Virginia",2023,https://doi.org/10.1016/j.mlwa.2023.100518,24
+causes,Future Projection of Extreme Rainfall for Flood Management due to Climate Change in an Urban Area,2021,https://doi.org/10.1061/jswbay.0000954,14
+prediction,PCA-IDNN Urban Inundation Mapping Code,2026,https://doi.org/10.5281/zenodo.21675717,0
+prediction,Return period assessment of urban pluvial floods through modelling of rainfall–flood response,2018,https://doi.org/10.2166/hydro.2018.133,33
+use,Can Autonomous Vehicles Safely Cross Flooded Roads? An MPM Simulation Pipeline,2026,https://doi.org/10.26153/tsw/64555,0
+prediction,"Road Flooding in Kigali City, Rwanda: Causes, Effects on Road Transportation and Mitigation Measures",2022,https://doi.org/10.15244/pjoes/146215,25
+data,A simplified approach for flood modeling in urban environments,2018,https://doi.org/10.2166/nh.2018.149,72
+causes,Development of a modelling framework for integrated catchment flood risk management,2017,https://doi.org/10.17635/lancaster/thesis/171,0
+use,The Value of Near Real-Time Earth Observations for Improved Flood Disaster Response,2019,https://doi.org/10.3389/fenvs.2019.00127,74
+disagree,Urban and rural flood forecasting: a case study of a small town in Iowa,2018,https://doi.org/10.17077/etd.50dadj9x,1
+causes,"Effects of Increasing Impervious Surface on Water Quality in Ile-Ife Urban Watershed, Southwestern Nigeria",2022,https://doi.org/10.4236/gep.2022.1012010,7
+data,The Shifting Impact of Recurrent Flooding on Transportation Accessibility: A Case Study of Affected Populations in The Hampton Roads Region,2024,https://doi.org/10.48550/arxiv.2402.07959,1
+causes,The Value of Urban Flood Modeling,2021,https://doi.org/10.1029/2020ef001739,138
+prediction,"Improving Real-Time Street-Scale Flood Forecasting in Coastal-Urban Environments using Surrogate Modeling, Transfer Learning, and Physics-Informed Machine Learning",2026,https://doi.org/10.18130/knje-h204,0
+use,Probabilistic functionality assessment of road networks for medical emergency vehicles during flooding,2026,https://doi.org/10.1007/s11069-026-08005-z,6
+prediction,Graph based urban flood prediction with GNNs,2026,https://doi.org/10.30574/wjarr.2026.29.3.0719,0
+prediction,Impact‐Based Forecasting for Pluvial Floods,2021,https://doi.org/10.1029/2020ef001851,95
+data,WSN and Fuzzy Logic for Flash Flood and Traffic Congestion Detection,2018,https://doi.org/10.13140/rg.2.2.25771.54564,0
+disagree,Data and code: Random cross-validation overestimates the accuracy of machine-learning environmental maps: a meta-analysis of 266 studies,2026,https://doi.org/10.17605/osf.io/s8y5h,0
+data,Crowdsourced-based deep convolutional networks for urban flood depth mapping,2022,https://doi.org/10.35490/ec3.2022.145,5
+disagree,IoT-Enabled Flood Severity Prediction via Ensemble Machine Learning Models,2020,https://doi.org/10.1109/access.2020.2986090,98
+causes,"Deep Tunnel for Regulating Combined Sewer Overflow Pollution and Flood Disaster: A Case Study in Guangzhou City, China",2016,https://doi.org/10.3390/w8080329,59
+causes,Calculation method of short-duration rainstorm intensity formula considering nonstationarity of rainfall series: impacts on the simulation of urban drainage system,2021,https://doi.org/10.2166/wcc.2021.151,5
+use,Adapting cities to the surge: A comprehensive review of climate-induced urban flooding,2024,https://doi.org/10.1016/j.rineng.2024.102123,347
+prediction,"Comparing strategies for training LSTM models for street-scale urban flood prediction in Norfolk, Virginia",2026,https://doi.org/10.1016/j.ejrh.2026.103405,2
+causes,Urbanization and hydrological dynamics: a 22-year assessment of impervious surface changes and runoff in an urban watershed,2024,https://doi.org/10.3389/frwa.2024.1455763,50
+use,Enhancing urban resilience: Managing flood-induced disruptions in road networks,2025,https://doi.org/10.1016/j.trip.2025.101383,51
+prediction,Code for Comparison of design alternatives for real-time urban flood prediction using field-measured flood-depth data,2026,https://doi.org/10.5281/zenodo.22785754,0
+use,Research progress on vehicle instability risk threshold and discriminant criteria under urban flooding condition,2025,https://doi.org/10.13928/j.cnki.wrahe.2025.03.003,0
+causes,Urban flood modelling and sensitivity analysis: water exchange between the ground surface and the underground sewer network,2021,https://doi.org/10.5194/egusphere-egu21-1812,0
+prediction,UrbanFloodKG: An Urban Flood Knowledge Graph System for Risk Assessment,2023,https://doi.org/10.1145/3583780.3615105,12
+data,Systematically retrofitting city streets: Meeting the demands of climate change through multifunctional climate-responsive street gardens,2021,https://doi.org/10.5379/urbani-izziv-en-2021-32-01-004,11
+prediction,Coping with Pluvial Floods by Private Households,2016,https://doi.org/10.3390/w8070304,127
+data,Early Flood and Victim Detection,2021,https://doi.org/10.22214/ijraset.2021.36527,0
+causes,"Derivation of short-term design rainfall intensity from daily rainfall data for urban drainage design using empirical equations in robe town, Ethiopia",2023,https://doi.org/10.15406/ijh.2023.07.00340,7
+causes,Pluvial Flooding in European Cities—A Continental Approach to Urban Flood Modelling,2017,https://doi.org/10.3390/w9040296,80
+disagree,Smaller is better? Unduly nice accuracy assessments in roof detection using remote sensing data with machine learning and k-fold cross-validation,2023,https://doi.org/10.1016/j.heliyon.2023.e14045,61
+disagree,Breaking Down the Computational Barriers to Real‐Time Urban Flood Forecasting,2021,https://doi.org/10.1029/2021gl093585,112
+data,Anticipating street-flooding complaints through rainfall data: a Value-at-Risk approach for urban operations,2026,https://doi.org/10.1016/j.cacint.2026.100511,0
+data,"Flood Risk in Urban Areas: Modelling, Management and Adaptation to Climate Change. A Review",2022,https://doi.org/10.3390/hydrology9030050,467
+causes,Urban Runoff in the U.S. Southwest: Importance of Impervious Surfaces for Small-Storm Hydrology,2017,https://doi.org/10.1061/(asce)he.1943-5584.0001610,34
+causes,Evaluation and communication of pluvial flood risks in urban areas,2019,https://doi.org/10.1002/wat2.1401,66
+prediction,Fast Simulation of Urban Pluvial Floods Using a Deep Convolutional Neural Network Model,2024,https://doi.org/10.3850/iahr-hic2483430201-488,0
+use,Modeling and Assessment of Urban Flooding in Coupled Urban Drainage and Road Networks,2026,https://doi.org/10.11988/ckyyb.20251143,0
+prediction,Risk-Based Early Warning System for Pluvial Flash Floods: Approaches and Foundations,2019,https://doi.org/10.3390/geosciences9030127,77
+prediction,Machine Learning Surrogate Modeling to Improve Urban Flood Predictions,2026,https://doi.org/10.22541/essoar.177248554.45191696/v1,0
+data,Towards Low-Cost IoT and LPWAN-Based Flood Forecast and Monitoring System,2022,https://doi.org/10.5383/juspn.17.01.006,11
+disagree,Recent Advances in Real-Time Pluvial Flash Flood Forecasting,2020,https://doi.org/10.3390/w12020570,139
+use,Flood risk and adaptation in Indian coastal cities: recent scenarios,2018,https://doi.org/10.1007/s13201-018-0881-9,203
+prediction,Physics Informed Data Driven model for Flood Prediction: Application of Deep Learning in prediction of urban flood development,2019,https://doi.org/10.48550/arxiv.1908.10312,54
+use,Influence of road characteristics on flood fatalities in Australia,2019,https://doi.org/10.1080/17477891.2019.1609407,40
+prediction,Climate Adaptation of Roads to Flooding Hazards—A Review,2024,https://doi.org/10.3390/constrmater4040041,15
+prediction,Intelligent Prediction of Flood Disaster Risk Levels Based on Knowledge Graph and Graph Neural Networks,2025,https://doi.org/10.1109/access.2025.3525757,21
+causes,Adapting to urban flooding: a case of two cities in South Asia,2019,https://doi.org/10.2166/wp.2019.174,109
+disagree,kNNDM CV: k -fold nearest-neighbour distance matching cross-validation for map accuracy estimation,2024,https://doi.org/10.5194/gmd-17-5897-2024,105
+prediction,Dynamic Pluvial Flash Flooding Hazard Forecast Using Weather Radar Data,2021,https://doi.org/10.3390/rs13152943,18
+data,How urban form impacts flooding,2024,https://doi.org/10.1038/s41467-024-50347-4,188
+data,Urban flood risk and green infrastructure: Who is exposed to risk and who benefits from investment? A case study of three U.S. Cities,2022,https://doi.org/10.1016/j.landurbplan.2022.104417,177
+use,ReAFFIRM: Real-time Assessment of Flash Flood Impacts – a Regional high-resolution Method,2020,https://doi.org/10.1016/j.envint.2019.105375,75
+disagree,Cross-validation methods for spatially dependent data,2025,https://doi.org/10.70675/e30509d8z03f1z40bbzb204zf537a241e9b0,0
+use,Cognitive and Organisational Dynamics of Decision-Making in Urban Flood Emergencies for Sustainable and Resilient Cities: A Systematic Review,2026,https://doi.org/10.3390/su182211800,0
+causes,Identification of the Areas at High Pluvial Flood Risk Based on Urban Hydraulic Modelling. Case Study for Tulcea Municipality,2023,https://doi.org/10.2478/mmce-2023-0004,0
+data,Automated urban flood level detection based on flooded bus dataset using YOLOv8,2025,https://doi.org/10.5194/nhess-25-3525-2025,15
+causes,"CLIMATE CHANGE, RAINFALL INTENSITY AND INTENSITY DURATION FREQUENCY CURVES",2026,https://doi.org/10.58532/nbennur3274c10,0
+causes,"Modelling the role of permeable pavements in mitigating pluvial flooding in Genoa, Italy",2025,https://doi.org/10.1016/j.ejrh.2025.102596,5
+data,Flooded streets — A crowdsourced sensing system for disaster response: A case study,2016,https://doi.org/10.1109/syseng.2016.7753186,23
+prediction,"Smart flood resilience: harnessing community-scale big data for predictive flood risk monitoring, rapid impact assessment, and situational awareness",2022,https://doi.org/10.1088/2634-4505/ac7251,104
+prediction,Hybrid Surrogate Model for Timely Prediction of Flash Flood Inundation Maps Caused by Rapid River Overflow,2022,https://doi.org/10.3390/forecast4010007,42
+use,Flash Flood Impact Assessment in Jeddah City: An Analytic Hierarchy Process Approach,2020,https://doi.org/10.3390/hydrology7010010,62
+use,Assessing the risk of vehicle instability due to flooding,2021,https://doi.org/10.1111/jfr3.12738,36
+causes,The Influence of Road Network Topology on Street Flooding in New York City—A Social Media Data Approach,2023,https://doi.org/10.7302/7087,0
+causes,"The Impacts of Land Use Changes in Urban Hydrology, Runoff and Flooding: A Review",2023,https://doi.org/10.4236/cus.2023.111007,68
+prediction,Assessing Surface Water Flood Risks in Urban Areas Using Machine Learning,2021,https://doi.org/10.3390/w13243520,34
+use,Knowledge Graph-Driven Training Data Construction for Urban Flood-Traffic Scenario Generation Using Small Language Models,2026,https://doi.org/10.32604/cmc.2026.081652,0
+data,Smart Flood Detection with AI and Blockchain Integration in Saudi Arabia Using Drones,2023,https://doi.org/10.3390/s23115148,61
+prediction,A spatial–temporal graph deep learning model for urban flood nowcasting leveraging heterogeneous community features,2023,https://doi.org/10.1038/s41598-023-32548-x,121
+causes,Flood risks on assets and livelihoods in tropical catchments within oil palm landscapes,2016,https://doi.org/10.4225/28/5a9f309681ad5,1
+prediction,"Assessing Flood Indirect Impacts on Road Transport Networks Applying Mesoscopic Traffic Modelling: The Case Study of Santarém, Portugal",2022,https://doi.org/10.3390/app12063076,54
+causes,Low-Sloped Rooftop Storm-Water Detention Assembly to Mitigate Urban Flooding,2022,https://doi.org/10.3390/buildings13010008,10
+causes,Anthropogenic intensification of life-threatening rainfall extremes: Implications for flash floods in urban areas,2023,https://doi.org/10.5194/egusphere-egu23-14790,4
+prediction,An Overview of the Performance and Operational Applications of the MRMS and FLASH Systems in Recent Significant Urban Flash Flood Events,2021,https://doi.org/10.1175/bams-d-19-0273.1,26
+prediction,Surrogate Global Optimization for Identifying Cost‐Effective Green Infrastructure for Urban Flood Control With a Computationally Expensive Inundation Model,2022,https://doi.org/10.1029/2021wr030928,54
+disagree,Machine Learning Models for Early Warning of Coastal Flooding and Storm Surges,2025,https://doi.org/10.36956/sms.v7i3.2438,4
+prediction,Physics-Informed CNN-LSTM for Street-Scale Urban Flood Prediction: Reconciling Aggregate Accuracy and Street-Level Plausibility,2026,https://doi.org/10.3390/w18151809,0
+use,Evaluation of the risk due to fluvial flooding in vehicles and road infrastructures at basin scale,2020,https://doi.org/10.4995/thesis/10251/157654,0
+data,A review of the current status of flood modelling for urban flood risk management in the developing countries,2020,https://doi.org/10.1016/j.sciaf.2020.e00269,440
+causes,AI-Improved Resolution Projections of Population Characteristics and Imperviousness Can Improve Resolution and Accuracy of Urban Flood Predictions,2021,https://doi.org/10.2172/1769673,1
+prediction,FloodSformer: A transformer-based data-driven model for predicting the 2-D dynamics of fluvial floods,2025,https://doi.org/10.1016/j.envsoft.2025.106599,13
+prediction,A Review of Citizen Science and Crowdsourcing in Applications of Pluvial Flooding,2019,https://doi.org/10.3389/feart.2019.00044,177
+causes,Natural flood protection: streamlining the planning of flood detention in natural landscapes for the reduction of urban flooding,2021,https://doi.org/10.2166/wst.2021.628,5
+data,Satellite imaging reveals increased proportion of population exposed to floods,2021,https://doi.org/10.1038/s41586-021-03695-w,1955
+disagree,Flood Uncertainty Estimation Using Deep Ensembles,2022,https://doi.org/10.3390/w14192980,52
+data,Hydrological and Hydraulic Modeling Applied to Flash Flood Events in a Small Urban Stream,2022,https://doi.org/10.3390/hydrology9120223,38
+use,An Evaluation of the Humanitarian Supply Chains in the Event of Flash Flooding,2023,https://doi.org/10.3390/w15183323,15
+use,Sensing urban road inundation risk during extreme rainfall via a Vehicle-as-Flood-Gauge approach,2026,https://doi.org/10.1080/17538947.2026.2657148,1
+causes,The Relevance of Grated Inlets within Surface Drainage Systems in the Field of Urban Flood Resilience. A Review of Several Experimental and Numerical Simulation Approaches,2021,https://doi.org/10.3390/su13137189,54
+disagree,Using machine learning for the prediction of flood-related 112 calls,2026,https://doi.org/10.5194/nhess-26-3943-2026,1
+disagree,Cross-Validation Bias in Presence-Only Spatial Models Applied to Topoclimatic Zoning,2026,https://doi.org/10.5281/zenodo.22036761,0
+prediction,Application of AI in Urban Flash Flood Risk Assessment: From Real-time Warning to Resilience Planning,2025,https://doi.org/10.54254/2755-2721/2025.22398,5
+use,"Fews: IoT-Based Flood Early Warning System for Barangay Doña Imelda, Quezon City",2026,https://doi.org/10.51584/ijrias.2026.110100105,2
+use,An integrated evaluation of the National Water Model (NWM)–Height Above Nearest Drainage (HAND) flood mapping methodology,2019,https://doi.org/10.5194/nhess-19-2405-2019,212
+data,Prioritizing Urban Areas for the Deployment of Hyperlocal Flood Sensors Using Stakeholder Elicitation and Risk Analysis,2025,https://doi.org/10.1061/nhrefo.nheng-2280,7
+use,Preparedness against mobility disruption by floods,2018,https://doi.org/10.1016/j.scitotenv.2018.11.191,207
+causes,An Event-Based Resilience Index to Assess the Impacts of Land Imperviousness and Climate Changes on Flooding Risks in Urban Drainage Systems,2023,https://doi.org/10.3390/w15142663,30
+use,"The Benefits and Challenges of Implementing Impact-Based Severe Weather Warning Systems: Perspectives of Weather, Flood, and Emergency Management Personnel",2021,https://doi.org/10.1175/wcas-d-20-0110.1,112
+data,AlleyFloodNet: A Ground-Level Image Dataset for Rapid Flood Detection in Economically and Flood-Vulnerable Areas,2025,https://doi.org/10.3390/electronics14102082,10
+causes,Impact of Climate Change on Disruption to Urban Transport Networks from Pluvial Flooding,2017,https://doi.org/10.1061/(asce)is.1943-555x.0000372,218
+causes,From Extreme Rainfall to Flash-Flood Risk: Hydrological Modelling and Climate-Resilient Planning in Steep Insular Catchments,2026,https://doi.org/10.5772/intechopen.1018886,0
+causes,Investigating the Contribution of Stratiform and Convective Rainfall to Urban Flooding Through Radar Observations,2026,https://doi.org/10.1029/2026jd047258,0
+data,Enhancing geo-localization for crowdsourced flood imagery via LLM-guided attention,2026,https://doi.org/10.1016/j.compenvurbsys.2026.102434,5
+prediction,"Advancing the Flood Resilience of Coastal Urban Communities Through Camera-Based Monitoring, Machine Learning Spatiotemporal Forecasting & Integrated Physics-Based Modeling",2026,https://doi.org/10.18130/ktg2-sk58,0
+disagree,Urban Impacts on Extreme Monsoon Rainfall and Flooding in Complex Terrain,2019,https://doi.org/10.1029/2019gl083363,118
+causes,The complexities of urban flood response: Flood frequency analyses for the Charlotte metropolitan region,2017,https://doi.org/10.1002/2016wr019997,79
+disagree,Urban Flood Prediction Models Using GIS and Machine Learning,2019,https://doi.org/10.67228/3071-6357/ijmrse-2019pii9j4k,0
+causes,"Impacts of Spatial Layout of Green Infrastructure in Urban Residential Areas on Surface Runoff During Long‐ and Short‐Duration Rainfall Intensity: A Case Study in Wuhan, China",2025,https://doi.org/10.1002/hyp.70176,4
+data,Post‐event flood mapping for road networks using taxiGPS data,2022,https://doi.org/10.1111/jfr3.12799,17
+causes,Blocked Drains and Rising Waters: Solid Waste Mismanagement as a Driver of Urban Flood Risk in Nigeria,2026,https://doi.org/10.21203/rs.3.rs-11514071/v1,0
+use,STUDY ON FLOODING AND VEHICLE STABILITY AT CAR ACCIDENT DUE TO HORIZONALLY 2-D FLOOD SIMULATION,2021,https://doi.org/10.2208/jscejhe.77.2_i_1441,2
+data,VALIDATION AND PERFORMANCE ANALYSIS OF A NONLINEARPRESSURE-COUPLED URBAN FLOOD MODEL USING A CROSS-DOMAIN CO2 PLUME OPERATOR,2026,https://doi.org/10.5281/zenodo.20844667,0
+prediction,The impact of catchment management on emergency management of flash-flood,2016,https://doi.org/10.1504/ijem.2016.076618,5
+use,Exposing biased risk estimation of emergency service disruptions during urban floods,2026,https://doi.org/10.1038/s42949-026-00473-3,0
+prediction,Revealing Deep Learning Model Preferences for Spatio‐Temporal Drivers of Runoff Forecasting: A SHAP ‐Based Comparative Study,2026,https://doi.org/10.1111/jfr3.70185,4
+use,"Evaluation and optimization of a site-specific early warning tool for flood hazards in Catalonia, Spain",2025,https://doi.org/10.5194/egusphere-egu25-18842,0
+data,Identification of Inundation Using Low-Resolution Images from Traffic-Monitoring Cameras: Bayes Shrink and Bayesian Segmentation,2020,https://doi.org/10.3390/w12061725,3
+causes,Pluvial flood loss to private households,2019,https://doi.org/10.25932/publishup-42991,5
+prediction,Physics-guided deep learning for radar rainfall nowcasting in flash-flood early warning: Lead-time skill and an illustrative utility proxy,2026,https://doi.org/10.1016/j.nhres.2026.01.003,0
+causes,The impact of impervious surfaces on ecohydrology and health in urban ecosystems of Banská Bystrica (Slovakia),2016,https://doi.org/10.17221/65/2015-swr,23
+disagree,Global mapping of highly pathogenic avian influenza H5N1 and H5Nx clade 2.3.4.4 viruses with spatial cross-validation,2016,https://doi.org/10.7554/elife.19571,70
+use,Smart Rainwater Management System for Flood Mitigation for House,2024,https://doi.org/10.1109/icccnt61001.2024.10725565,2
+data,Using crowdsourced data to estimate passenger vehicle travel delays from nuisance flooding,2024,https://doi.org/10.1016/j.trd.2024.104307,12
+data,Validation of flood risk models: Current practice and possible improvements,2018,https://doi.org/10.1016/j.ijdrr.2018.10.022,202
+prediction,Flood impacts on urban road connectivity in southern China,2022,https://doi.org/10.1038/s41598-022-20882-5,64
+use,A Real-time Traffic Routing Framework for Flood Risk Management Using Live Urban Observation Data,2020,https://doi.org/10.5194/egusphere-egu2020-5194,2
+prediction,MetaTrans-FSTSF: A Transformer-Based Meta-Learning Framework for Few-Shot Time Series Forecasting in Flood Prediction,2024,https://doi.org/10.3390/rs17010077,26
+prediction,Enhancing urban flood risk assessment: A PCA-integrated deep learning surrogate for hazard and damage prediction,2026,https://doi.org/10.1016/j.watres.2026.127064,0
+data,"Application of Machine Learning for Integrated Flood Risk Assessment: Case Study of Hurricane Harvey in Houston, Texas",2026,https://doi.org/10.20900/jsr20260025,2
+data,Flood inundation forecasts using validation data generated with the assistance of computer vision,2018,https://doi.org/10.2166/hydro.2018.044,88
+use,Big Data Approaches for coastal flood risk assessment and emergency response,2018,https://doi.org/10.1002/wcc.543,71
+causes,Dam Safety: Sediments and Debris Problems,2020,https://doi.org/10.47260/jesge/1112,22
+data,Flood Detection Using Real-Time Image Segmentation from Unmanned Aerial Vehicles on Edge-Computing Platform,2022,https://doi.org/10.3390/rs14010223,121
+causes,"Hydraulic modelling of permeable pavements to mitigate pluvial flooding in the city of Genoa, Italy",2025,https://doi.org/10.5194/egusphere-egu24-17392,0
+use,Reliability-Based Estimation of Traffic Interruption Probability due to Road Waterlogging,2018,https://doi.org/10.1155/2018/2850546,17
+causes,A Study on the Improvement of Flood Forecasting Techniques in Urban Areas by Considering Rainfall Intensity and Duration,2019,https://doi.org/10.3390/w11091883,17
+causes,Socio-spatial inequalities in flood resilience: Rainfall flooding in the city of Arnhem,2020,https://doi.org/10.1016/j.cities.2020.102843,95
+use,Flood Risk and Vulnerability from a Changing Climate Perspective: An Overview Focusing on Flash Floods and Associated Hazards in Jeddah,2023,https://doi.org/10.3390/w15203641,39
+use,Flood Alert Mapper: A Community-Powered Real-Time Flood Reporting and Rescue Location System,2026,https://doi.org/10.51244/ijrsi.2026.1306000067,0
+prediction,A Temporal Fusion Transformer Model to Forecast Overflow from Sewer Manholes during Pluvial Flash Flood Events,2024,https://doi.org/10.3390/hydrology11030041,23
+disagree,Spectral–Texture Feature Fusion With Spatial Group Cross-Validation for Sea Ice Mapping Using HY-1C Satellite Imagery,2026,https://doi.org/10.1109/jstars.2026.3726172,0
+data,IOT Based Bridge Collapse and Flood Detection System,2023,https://doi.org/10.48175/ijarsct-8393,2
+prediction,Towards identification of critical rainfall thresholds for urban pluvial flooding prediction based on crowdsourced flood observations,2018,https://doi.org/10.5194/hess-2017-751,14
+causes,A Depression-Based Index to Represent Topographic Control in Urban Pluvial Flooding,2019,https://doi.org/10.3390/w11102115,43
+use,A Dynamic Simulation Framework for Evaluating the Impacts of Urban Flooding on Transportation Systems,2026,https://doi.org/10.1007/s13753-026-00697-y,8
+use,Producing and Communicating Flood Risk: A Knowledge System Analysis of FEMA Flood Maps in New York City,2021,https://doi.org/10.1007/978-3-030-63131-4_5,8
+data,A Review of the Internet of Floods: Near Real-Time Detection of a Flood Event and Its Impact,2019,https://doi.org/10.3390/w11112275,57
+prediction,A modular coupled physics-informed neural network framework for urban flood prediction,2026,https://doi.org/10.2166/wcc.2026.311,11
+causes,The impact of bar grate extremal clogging on the discharge capacity of stormwater inlets in orifice mode,2026,https://doi.org/10.2166/wst.2026.283,0
+causes,SURFACE WATER INFILTRATION BASED APPROACH FOR URBAN FLOOD SIMULATIONS,2019,https://doi.org/10.3850/38wc092019-1229,6
+disagree,A Performance Comparison Study on Climate Prediction in Weifang City Using Different Deep Learning Models,2024,https://doi.org/10.3390/w16192870,161
+data,Twitter - a new citizen science solution for urban flood database #urban floods #flood database,2023,https://doi.org/10.21203/rs.3.rs-3045515/v1,2
+causes,Role of climate change in urban flood-relevant sub-daily rainfall extremes in India,2026,https://doi.org/10.5194/egusphere-egu26-10399,0
+use,Local floods induce large-scale abrupt failures of road networks,2019,https://doi.org/10.1038/s41467-019-10063-w,249
+prediction,SUSTAINABLE USE OF STABILIZED FLOOD MUD AS SUBGRADE SOIL FOR LOW VOLUME TRAFFIC ROADS,2019,https://doi.org/10.24200/sci.2019.50523.1749,4
+data,Street to Cloud: Improving Flood Maps With Crowdsourcing and Semantic Segmentation,2020,https://doi.org/10.48550/arxiv.2011.08010,7
+causes,Smart Drains for Urban Flood Mitigation in Kolkata Howrah: A Technical Report,2025,https://doi.org/10.51583/ijltemas.2025.1408000146,0
+prediction,High-Performance Full-Scale Urban Flood Prediction: A Scalable Solution for Dynamic Inundation Mapping,2025,https://doi.org/10.5194/egusphere-egu25-2425,0
+use,Pluvial flooding damage scenarios using remote sensing and deep learning models for urban object detection,2026,https://doi.org/10.5194/egusphere-2026-1625,0
+prediction,Improving the rainfall nowcast for fine temporal and spatial scales suitable for urban hydrology,2021,https://doi.org/10.15488/10487,3
+data,JamVis: exploration and visualization of traffic jams,2022,https://doi.org/10.1140/epjs/s11734-021-00424-2,15
+data,A critical review of real-time modelling of flood forecasting in urban drainage systems,2022,https://doi.org/10.1016/j.jhydrol.2022.127476,247
+causes,"Linking Rainfall Extremes, Urban Surface Characteristics and Urban Flooding Using Earth Observation Data",2026,https://doi.org/10.5194/isprs-archives-l-m-1-2026-201-2026,0
+prediction,Urban Flood Prediction Using Deep Neural Network with Data Augmentation,2020,https://doi.org/10.3390/w12030899,97
+data,Mapping Floods in Urban Areas From Dual-Polarization InSAR Coherence Data,2021,https://doi.org/10.1109/lgrs.2021.3110132,64
+causes,Developing Green Infrastructure Strategies Based on the Analysis of Sewer System Critical Components,2021,https://doi.org/10.3390/w13192694,8
+disagree,Aligning Validation with Deployment in Spatial Prediction: Target-Weighted Cross-Validation,2026,https://doi.org/10.48550/arxiv.2603.29981,10
+data,Disrupted surgical care following a natural disaster in Brazil: lessons from the 2024 Rio Grande do Sul floods,2026,https://doi.org/10.1136/bmjgh-2025-023305,0
+data,Data Fragmentation as a Critical Bottleneck in Disaster Response Planning: The EVAC-AI Case Study for Flood Risk Assessment,2026,https://doi.org/10.1609/aaaiss.v10i1.43454,0
+disagree,A Comprehensive Review of Machine Learning Approaches for Flood Depth Estimation,2025,https://doi.org/10.1007/s13753-025-00639-0,67
+use,"Urban floods disrupt healthcare before, during, and after peak flooding",2026,https://doi.org/10.21203/rs.3.rs-10243607/v1,0
+disagree,An empirical rainfall threshold approach for the civil protection flood warning system on the Milan urban area,2023,https://doi.org/10.1016/j.jhydrol.2023.130513,21
+causes,A Temperature-Scaling Approach for Projecting Changes in Short Duration Rainfall Extremes from GCM Data,2019,https://doi.org/10.3390/w11020313,27
+data,Scalable flood level trend monitoring with surveillance cameras using a deep convolutional neural network,2019,https://doi.org/10.5194/hess-23-4621-2019,163
+data,"GIS-Based Urban Flood Resilience Assessment Using Urban Flood Resilience Model: A Case Study of Peshawar City, Khyber Pakhtunkhwa, Pakistan",2021,https://doi.org/10.3390/rs13101864,173
+use,Flood-ABM: An agent-based model of differential flood effects on population groups and their decision-making processes,2025,https://doi.org/10.1016/j.ijdrr.2025.105698,8
+prediction,The Effects of Flood-induced Lane Reduction on the Capacity of a Road Network,2024,https://doi.org/10.5109/7323361,1
+prediction,Establishing Neural Network Models for Predicting Flood Propagation and Recession in Urban Roads,2025,https://doi.org/10.21015/vtm.v13i2.2106,1
+prediction,Lessons learned from flash floods early warning system in a mountainous rur-urban region of Colombia,2025,https://doi.org/10.1016/j.envc.2025.101199,12
+causes,Fast urban inundation simulation with RIM2D for flood risk assessment and forecasting,2024,https://doi.org/10.3389/frwa.2024.1310182,33
+causes,Cleanlet: a smart app for enhancing urban flood resilience through automated stormwater inlet management,2025,https://doi.org/10.2166/hydro.2025.099,0
+prediction,Machine Learning Framework Supervised by Hydraulic Mechanical Models for Real-time Pluvial Flood Prediction,2023,https://doi.org/10.2197/ipsjjip.31.256,4
+prediction,Urban Flooding Prediction Method Based on the Combination of LSTM Neural Network and Numerical Model,2023,https://doi.org/10.3390/ijerph20021043,67
+data,Integrated Multiscale Urban Flood Modeling with Drainage pipe system,2022,https://doi.org/10.5194/egusphere-egu22-3389,0
+disagree,The use of cross-validation has overestimated the value of genomic selection in plant breeding,2026,https://doi.org/10.64898/2026.01.05.697784,6
+use,Social Capital and Disaster Resilience Nexus: A Study of Flash Flood Recovery in Jeddah City,2020,https://doi.org/10.3390/su12114668,69
+disagree,Reviewing operational and near operational progress in surface water flood forecasting for urban areas,2020,https://doi.org/10.5194/egusphere-egu2020-20391,0
+causes,Capacity of street inlets with partially severed grate openings,2016,https://doi.org/10.15142/t3w01s,9
+use,Instability Criteria for Vehicles in Motion Exposed to Flood Risks,2018,https://doi.org/10.1051/matecconf/201820307003,6
+causes,"Spatial-temporal evolution of influencing mechanism of urban flooding in the Guangdong Hong Kong Macao greater bay area, China",2023,https://doi.org/10.3389/feart.2022.1113997,44
+prediction,Machine Learning-Based Prediction of Urban Flooding Using Rainfall Data,2026,https://doi.org/10.64388/irev9i11-1717876,0
+causes,Urban Floods Adaptation and Sustainable Drainage Measures,2017,https://doi.org/10.3390/fluids2040061,40
+data,Data From the Drain: A Sensor Framework That Captures Multiple Drivers of Chronic Coastal Floods,2023,https://doi.org/10.1029/2022wr032392,40
+prediction,A hybrid deep learning model for predictive flood warning and situation awareness using channel network sensors data,2020,https://doi.org/10.1111/mice.12629,98
+use,Smart flood monitoring in Guwahati city: A LoRa-based AIoT and edge computing sensor framework,2024,https://doi.org/10.58414/scientifictemper.2024.15.4.22,2
+prediction,"Rapid Inundation Mapping Using the US National Water Model, Satellite Observations, and a Convolutional Neural Network",2024,https://doi.org/10.1029/2024gl109424,32
+causes,Characteristics of impervious surface and its effect on direct runoff: a case study in a rapidly urbanized area,2019,https://doi.org/10.2166/ws.2019.064,30
+prediction,Influence of trenches and subway system on pluvial flood forecast,2025,https://doi.org/10.5194/egusphere-egu24-18526,0
+causes,Analysis of the Effect of Clogging of Road Grate Inlets Due to Poor Construction and Lack of Strength on Drainage Efficiency and Momentum,2024,https://doi.org/10.9798/kosham.2023.24.3.61,0
+use,The impact of flooding on aquatic ecosystem services,2018,https://doi.org/10.1007/s10533-018-0449-7,404
+use,Sentinel-2 Satellites Provide Near-Real Time Evaluation of Catastrophic Floods in the West Mediterranean,2019,https://doi.org/10.3390/w11122499,92
+causes,Addressing Combined Sewer Overflows in the Brightmoor Neighborhood of Detroit through Community Driven Nature Based Solutions,2024,https://doi.org/10.2175/193864718825159337,0
+prediction,Applying Transfer Learning for Street‐Scale Nuisance Flood Forecasting in Coastal‐Urban Environments,2026,https://doi.org/10.1029/2025wr041818,2
+prediction,Indirect Damage of Urban Flooding: Investigation of Flood-Induced Traffic Congestion Using Dynamic Modeling,2018,https://doi.org/10.3390/w10050622,47
+disagree,Assessing the Feasibility of Landsat-Driven NO 2 Prediction: A Spatial Cross-Validation Framework,2026,https://doi.org/10.5194/isprs-annals-x-4-w8-2025-751-2026,2
+data,Low-Cost Sensors for Monitoring Coastal Climate Hazards: A Systematic Review and Meta-Analysis,2023,https://doi.org/10.3390/s23031717,38
+use,"Flood impact on urban roads and commuting: A case study of Wuhan, China",2022,https://doi.org/10.3389/fenvs.2022.1056854,29
+prediction,Improving the fidelity and performance of a conceptual flood inundation mapping approach using a machine learning-based surrogate model,2025,https://doi.org/10.1016/j.envsoft.2025.106664,9
+disagree,Urban flood forecasting using a hybrid modeling approach based on a deep learning technique,2023,https://doi.org/10.2166/hydro.2023.203,65
+data,Crowdsourced Data Relevance Analysis for Crowd-assisted Flood Disaster Management,2021,https://doi.org/10.4038/jgs.v1i1.25,1
+causes,Extreme Rainfall Intensification and Urban Flood Risk in Rapidly Growing Cities,2025,https://doi.org/10.5281/zenodo.22813036,0
+prediction,FloodGNN-GRU: a spatio-temporal graph neural network for flood prediction,2024,https://doi.org/10.1017/eds.2024.19,80
+data,Modelling urban stormwater drainage overflows for assessing flood hazards: application to the urban area of Dakar (Senegal),2025,https://doi.org/10.5194/nhess-25-1095-2025,13
+causes,"From Households to Communities: Building Flood Resilience Through Catchment Systems and Community Partnerships in Carrascal, Surigao del Sur",2026,https://doi.org/10.69569/jip.2025.782,1
+prediction,Development of novel hybridized models for urban flood susceptibility mapping,2020,https://doi.org/10.1038/s41598-020-69703-7,181
+prediction,FRENS: A YOLO-Based Traffic and Flood Monitoring System with Integrated Chatbot and Voice Assistance,2025,https://doi.org/10.1109/hnicem69498.2025.11569259,0
+disagree,Multivariate Cross-Validation and Measures of Accuracy and Precision,2023,https://doi.org/10.1007/s11004-022-10040-y,5
+use,"Flash flood swift water rescues, Texas, 2005–2014",2017,https://doi.org/10.1016/j.crm.2017.06.003,11
+causes,Evaluation of Emergency Response Capacity of Urban Pluvial Flooding Public Service Based on Scenario Simulation,2022,https://doi.org/10.3390/ijerph192416542,31
+data,Vehicle Safety Application through the Integration of Flood Detection and Safe Overtaking in Vehicular Communication,2024,https://doi.org/10.28991/cej-2024-010-09-015,15
+causes,Analyzing Change in Rainfall Pattern and Developing New Intensity-Duration-Frequency Relationships for the Vadodara City,2017,https://doi.org/10.1061/9780784480601.025,1
+disagree,Significant Impacts of Rainfall Redistribution through the Roof of Buildings on Urban Hydrology,2021,https://doi.org/10.1175/jhm-d-20-0220.1,15
+causes,Applying Remote Sensing to Determine the Percent Imperviousness for Urban Drainage Modelling,2018,https://doi.org/10.3923/rjes.2018.132.143,3
+data,Large‐scale physical facility and experimental dataset for the validation of urban drainage models,2024,https://doi.org/10.1002/hyp.15068,17
+use,Smart Disaster Response System using IoT and AI based Decision Making Algorithm,2025,https://doi.org/10.22214/ijraset.2025.69470,2
+data,A paradigm of extreme rainfall pluvial floods in complex urban areas: the flood event of 15 July 2020 in Palermo (Italy),2021,https://doi.org/10.5194/nhess-21-2563-2021,62
+prediction,Advancing rapid urban flood prediction: a spatiotemporal deep learning approach with uneven rainfall and attention mechanism,2024,https://doi.org/10.2166/hydro.2024.024,56
+use,"Vehicle‐related flood fatalities in Australia, 2001–2017",2020,https://doi.org/10.1111/jfr3.12616,51
+prediction,"Real-time, crowdsourcing-enhanced forecasting of building functionality during urban floods",2026,https://doi.org/10.1016/j.cacaie.2026.100163,1
+causes,Experimental calibration and validation of sewer/surface flow exchange equations in steady and unsteady flow conditions,2017,https://doi.org/10.1016/j.jhydrol.2017.06.024,117
+causes,Advances in experimental modelling of urban flooding,2020,https://doi.org/10.2166/9781789060768_0235,16
+causes,The influence of urban morphological changes on pluvial flooding during urban expansion,2025,https://doi.org/10.1016/j.scs.2025.107018,21
+prediction,Evolution from the physical process-based approaches to machine learning approaches to predicting urban floods: a literature review,2025,https://doi.org/10.1186/s40068-025-00409-3,49
+use,Flood Alert System Using Sensor Networks in Flood Prone Zone,2018,https://doi.org/10.18687/laccei2018.1.1.251,4
+prediction,Rainfall Forecasting in Jakarta Using Machine Learning and Transformer-Based Time Series Models,2026,https://doi.org/10.1007/978-3-032-25259-3_30,0
+data,Validating city-scale surface water flood modelling using crowd-sourced data,2016,https://doi.org/10.1088/1748-9326/11/12/124011,108
+prediction,Review on Urban Flood Risk Assessment,2022,https://doi.org/10.3390/su15010765,176
+causes,E-Rain Smart Storm Water Inlets Gate The GREEN MANAGEMENT for Smart Cities Roads Drain Rain System,2026,https://doi.org/10.54878/kqmk7y45,0
+use,How Does Flooding Influence Intra-Urban Mobility? The Case of Accra,2023,https://doi.org/10.3390/su152014997,19
+prediction,Extracting Flooded Roads by Fusing GPS Trajectories and Road Network,2019,https://doi.org/10.3390/ijgi8090407,12
+prediction,Spatially Enhanced Graph Neural Networks for Multi-Task Urban Risk and Accessibility Modeling,2026,https://doi.org/10.1109/iccmrai67732.2026.11724010,0
+prediction,FLOOD-PREPARED: A NOWCASTING SYSTEM FOR REAL-TIME IMPACT ADAPTION TO SURFACE WATER FLOODING IN CITIES,2020,https://doi.org/10.5194/isprs-annals-vi-4-w2-2020-9-2020,15
+causes,Intense Rainfall in Urban Areas: Characterization of High-Intensity Storms in the Metropolitan Area of Barcelona (2014–2022),2025,https://doi.org/10.3390/atmos17010041,3
+use,Flood Depth‒Damage Curves for Spanish Urban Areas,2020,https://doi.org/10.3390/su12072666,104
+prediction,Measuring Vulnerability to Flash Flood of Urban Dwellers,2021,https://doi.org/10.1007/978-981-16-2904-4_12,7
+data,WLD-InceptionV3: AI and Computer Vision-Based Urban Waterlogging Detection Using a Modified InceptionV3 Model,2024,https://doi.org/10.1145/3723178.3723183,3
+data,Enhancing inundation monitoring of road networks using crowdsourced flood reports,2024,https://doi.org/10.1007/s44212-024-00055-7,11
+causes,Design and Development of a Smart Stormwater Drain with an Automated Debris-Cleaning Mechanism for Urban Flood Mitigation,2026,https://doi.org/10.17148/iarjset.2026.1312124,0
+use,An investigation into driver's perceptions of road flooding and adherence to signage,2026,https://doi.org/10.1016/j.trf.2026.103639,0
+causes,Analysis of the impact and moderating effect of high-density development on urban flooding,2023,https://doi.org/10.1016/j.heliyon.2023.e22695,28
+data,Influence of Time Pressure and Flood Information Type on Flood Alert Effectiveness in Driving,2024,https://doi.org/10.1177/03611981241287539,2
+use,Going beyond the flood insurance rate map: insights from flood hazard map co-production,2018,https://doi.org/10.5194/nhess-18-1097-2018,113
+prediction,A rapid flood inundation model for hazard mapping based on least squares support vector machine regression,2019,https://doi.org/10.1111/jfr3.12522,127
+use,Urban flooding in a tropical coastal environment: Rainfall-impact patterns for early warning,2026,https://doi.org/10.1016/j.uclim.2026.103091,0
+data,Technical note: Laboratory modelling of urban flooding: strengths and challenges of distorted scale models,2019,https://doi.org/10.5194/hess-23-1567-2019,33
+prediction,Green AIoT-Based Flood Detection and Environmental Traffic Monitoring System on Urban Roads in Samarinda,2026,https://doi.org/10.37385/jaets.v8i1.11698,0
+causes,Modelling for Flood Mapping and Mitigation Using High-Resolution Topography and Citizen Science Data : Investigation in a Poorly-Gauged Basin,2025,https://doi.org/10.70675/d0e319dcz1e4cz4346z82ccz225e0fce1a1d,0
+causes,An efficient physics-based modeling strategy for pluvial floods in urban areas with a subgrid scheme for the stormwater drainage network,2025,https://doi.org/10.1016/j.jhydrol.2025.133617,22
+disagree,AI-Powered Flood Risk Prediction and Mapping for Urban Resilience,2025,https://doi.org/10.36227/techrxiv.175979253.37807272/v1,91
+data,A Novel Data‐Driven Probabilistic Approach for Consequence Specific Urban Flood Risk Mapping,2026,https://doi.org/10.1029/2025wr042621,2
+use,A Review of Decision Making Under Deep Uncertainty Applications Using Green Infrastructure for Flood Management,2022,https://doi.org/10.1029/2021ef002322,61
+causes,Characterizing the mechanisms of urban flooding during cloudburst rainfall events,2025,https://doi.org/10.17918/00011078,0
+disagree,Spatial Target Leakage in Location Intelligence: Quantifying Cross-Validation Bias from Spatial Autocorrelation,2026,https://doi.org/10.5281/zenodo.22149237,1
+prediction,Transfer and extension of experience from urban heavy rain flood risk warning,2023,https://doi.org/10.21203/rs.3.rs-3398604/v1,0
+prediction,Structured exploration of machine learning model complexity for spatio-temporal forecasting of urban flooding,2025,https://doi.org/10.1080/1573062x.2025.2589078,6
+use,Community Response to Early Warning System: An Empirical Study on Action Delay and Risk Perception,2026,https://doi.org/10.21203/rs.3.rs-10437735/v2,0
+use,"Experiments of an IoT-based wireless sensor network for flood monitoring in Colima, Mexico",2021,https://doi.org/10.2166/hydro.2021.126,74
+use,Enhancing Urban Traffic Resilience Under Pluvial Flooding Through Adaptive Signal Control,2026,https://doi.org/10.1007/s13753-026-00747-5,1
+data,"Urban resilience from the lens of social media data: Responses to urban flooding in Nanjing, China",2020,https://doi.org/10.1016/j.cities.2020.102884,155
+prediction,Feasibility of Emergency Flood Traffic Road Damage Assessment by Integrating Remote Sensing Images and Social Media Information,2024,https://doi.org/10.3390/ijgi13100369,19
+data,Combining low-cost drone surveys and citizen science to identify flood-prone areas,2026,https://doi.org/10.3389/frwa.2026.1748523,3
+causes,Urban pluvial flood adaptation: Results of a household survey across four German municipalities,2021,https://doi.org/10.1111/jfr3.12748,90
+disagree,High-Resolution Urban Flood Forecasting by Using a Coupled Atmospheric and Hydrodynamic Flood Models,2020,https://doi.org/10.3389/feart.2020.545612,29
+causes,Effect of Urban Green Spaces and Flooded Area Type on Flooding Probability,2016,https://doi.org/10.3390/su8020134,102
+prediction,Ensemble Learning Technology for Coastal Flood Forecasting in Internet-of-Things-Enabled Smart City,2021,https://doi.org/10.1007/s44196-021-00023-y,34
+disagree,Spatial information explained by prediction models under block cross-validation,2026,https://doi.org/10.1016/j.isprsjprs.2026.09.034,7
+causes,A spatiotemporal framework for the joint risk assessments of urban flood and urban heat island,2024,https://doi.org/10.1016/j.jag.2024.103686,25
+prediction,Risk-Based and Hydrodynamic Pluvial Flood Forecasts in Real Time,2020,https://doi.org/10.3390/w12071895,47
+causes,Climate Change Impacts and Flood Control Measures for Highly Developed Urban Watersheds,2018,https://doi.org/10.3390/w10070829,41
+disagree,Validation-Aware AI for Soil Contamination Assessment and Remediation,2026,https://doi.org/10.64823/ijctr.2601002,0
+prediction,Convolutional neural network model for rapid prediction of urban flash flood water depth and velocity maps,2026,https://doi.org/10.1016/j.jhydrol.2026.135601,8
+prediction,Deterioration of flood affected Queensland roads – An investigative study,2016,https://doi.org/10.1016/j.ijprt.2016.10.002,38
+disagree,Analysis of the Utilization of Machine Learning to Map Flood Susceptibility,2025,https://doi.org/10.1111/jfr3.70042,35
+use,Towards Enhanced Response: Integration of a Flood Alert System with Road Infrastructure Performance Models,2019,https://doi.org/10.1061/9780784482223.029,12
+causes,ASSESSING THE EFFECTS OF CHANGE IN IMPERVIOUS AREAS ON FLOODING IN TEXAS,2017,https://doi.org/10.1130/abs/2017sc-289511,0
+data,Design of a Smart Barrier to Internal Flooding,2022,https://doi.org/10.3390/inventions7040088,13
+use,Flash Flood Risks in Egypt A Comprehensive of Challenges and Solutions,2024,https://doi.org/10.21608/dusj.2024.433439,3
+disagree,Flood4castRTF: A Real-Time Urban Flood Forecasting Model,2021,https://doi.org/10.3390/su13105651,13
+prediction,Uncertainty Quantification for Multi‐Input Fluvial Flood Inundation Using GPR‐ and PCE‐Based Surrogates,2025,https://doi.org/10.1029/2024wr039668,9
+data,The wisdom of crowds for improved disaster resilience: a near-real-time analysis of crowdsourced social media data on the 2021 flood in Germany,2023,https://doi.org/10.1007/s10708-023-10858-x,102
+causes,Using Tabu Search Adjusted with Urban Sewer Flood Simulation to Improve Pluvial Flood Warning via Rainfall Thresholds,2019,https://doi.org/10.3390/w11020348,13
+causes,A weighted cellular automata 2D inundation model for rapid flood analysis,2016,https://doi.org/10.1016/j.envsoft.2016.07.008,317
+causes,"Assessment of pluvial flood events based on monitoring and modeling of an old urban storm drainage in the city center of Yangon, Myanmar",2024,https://doi.org/10.1007/s11069-024-06555-8,21
+data,Assessing GLOFAS discharge data for urban flood modelling in semi-arid region of Nigeria,2026,https://doi.org/10.1007/s44475-026-00027-2,2
+prediction,Graph neural networks for travel distance estimation and route recommendation under probabilistic hazards,2025,https://doi.org/10.1016/j.ijtst.2025.02.006,36
+use,Evaluating the Performance of Multi-criteria Decision-making Techniques in Flood Susceptibility Mapping,2023,https://doi.org/10.1007/s12594-023-2507-6,17
+causes,An Evaluation Framework for Urban Pluvial Flooding Based on Open-Access Data,2022,https://doi.org/10.3390/w15010046,30
+data,"Modelling Urban Pluvial Flooding in Cincinnati, Ohio, Using Machine Learning",2026,https://doi.org/10.3390/ijgi15040173,0
+causes,Urban Flooding Risk Assessment in the Rural-Urban Fringe Based on a Bayesian Classifier,2023,https://doi.org/10.3390/su15075740,16
+prediction,"Graph Neural Networks for Flood Modelling: A Review of Physics Encoding, Data Provenance, and Spatial Validation",2026,https://doi.org/10.1109/etecom71863.2026.11811138,0
+use,Determining the vehicle instability risk in stream crossings,2021,https://doi.org/10.1111/jfr3.12737,6
+causes,Predicting Accurate Urban Flooding from Nuisance Flows to Major Disasters,2018,https://doi.org/10.29007/81mt,0
+data,Representing buildings and urban features in hydrodynamic flood models,2023,https://doi.org/10.1111/jfr3.12950,42
+prediction,Observation-Guided Neural Surrogate Learning for Scientific Simulation Emulation: A Single-Gauge Flood-Inundation Proof of Concept,2026,https://doi.org/10.48550/arxiv.2604.25890,0
+use,Dynamic flood inundation forecasting in real-time including associated uncertainties for operational flood risk management,2019,https://doi.org/10.14459/2019md1484951,1
+causes,Increase in flood risk resulting from climate change in a developed urban watershed – the role of storm temporal patterns,2018,https://doi.org/10.5194/hess-22-2041-2018,351
+prediction,Witnesses for Urban Flash-Flood Pockets: A Fill-Time Bound and a Low-Cost Water-Level Warning Network,2026,https://doi.org/10.5281/zenodo.24109608,0
+use,Compound Flooding Escalates Unequal Access to Critical Facilities in Urban Areas,2026,https://doi.org/10.22541/essoar.176893862.28939066/v1,0
+disagree,Review of the status of urban flood monitoring and forecasting in TC region,2022,https://doi.org/10.1016/j.tcrr.2022.07.001,31
+use,Predicting and Changing Intentions to Avoid Driving into Urban Flash Flooding,2022,https://doi.org/10.3390/w14213477,8
+disagree,STUDY OF THE INUNDATION ANALYSIS OF FLASH FLOODS IN URBAN AREAS FOR RAINFALL IMPACT FORECASTING,2019,https://doi.org/10.2495/dman190141,1
+disagree,A permutation test and spatial cross-validation approach to assess models of interspecific competition between trees,2020,https://doi.org/10.1371/journal.pone.0229930,5
+causes,What Is Nuisance Flooding? Defining and Monitoring an Emerging Challenge,2018,https://doi.org/10.1029/2018wr022828,266
+causes,Urban Flood Modelling under Extreme Rainfall Conditions for Building-Level Flood Exposure Analysis,2023,https://doi.org/10.3390/hydrology10080172,51
+causes,Burst flooding in Singapore: an emerging urban flooding type revealed by high-temporal-resolution observations,2024,https://doi.org/10.1088/1748-9326/ad975c,9
+data,Sparse validation can mask process errors in urban flood modelling: evidence from large multimodal model-assisted video observations,2026,https://doi.org/10.31223/x50r5w,0
+data,Assessing the spatially heterogeneous transportation impacts of recurrent flooding in the Hampton roads region on auto accessibility,2025,https://doi.org/10.1016/j.trip.2025.101722,7
+causes,A Hydrological–hydraulic Modeling Framework for 2D Simulations of Street-level Urban Flooding,2026,https://doi.org/10.1007/s11269-026-04731-y,0
+use,"Wireless Sensor Networks for Smart Cities: Network Design, Implementation and Performance Evaluation",2021,https://doi.org/10.3390/electronics10020218,142
+prediction,A Rapid Prediction Model of Urban Flood Inundation in a High-Risk Area Coupling Machine Learning and Numerical Simulation Approaches,2021,https://doi.org/10.1007/s13753-021-00384-0,77
+prediction,OTTER-NYC: A Minute-Scale Multimodal Dataset for Urban Flood Event Dynamics and Forecasting,2026,https://doi.org/10.1038/s41597-026-08642-w,0
+data,Improved FedProx-TinyViT Model for Urban Flood Depth Reconstruction under Crowdsourced Images and Sensor Readings,2023,https://doi.org/10.64972/dea.2024.v3i3.3773d:28-40,0
+causes,Compound risk of extreme pluvial and ﬂuvial ﬂoods,2020,https://doi.org/10.5194/egusphere-egu2020-19300,2
+disagree,Uncertainty Analysis of Rainfall Scenarios for the Prediction of Flood Disasters in Urban Areas,2019,https://doi.org/10.9798/kosham.2019.19.2.255,1
+use,Exploring the Use of Flood Early Warning Systems by Communities in England,2025,https://doi.org/10.1111/jfr3.70153,2
+prediction,Urban Flash Flood Prediction through High-Resolution Hydrodynamic Modeling and Machine Learning Approaches,2024,https://doi.org/10.1109/igarss53475.2024.10641091,4
+data,Assessment of Stormwater Drainage Network to Mitigate Urban Flooding Using GIS Compatible PCSWMM Model,2018,https://doi.org/10.1061/9780784482025.005,14
+prediction,floodX: urban flash flood experiments monitored with conventional and alternative sensors,2017,https://doi.org/10.5194/essd-9-657-2017,52
+prediction,Spatiotemporal SWMM-LSTM surrogate modeling for efficient node-level water depth and inflow prediction in urban drainage networks,2026,https://doi.org/10.1017/wat.2026.10013,10
+disagree,Spatially autocorrelated training and validation samples inflate performance assessment of convolutional neural networks,2022,https://doi.org/10.1016/j.ophoto.2022.100018,283
+causes,Sustainable Stormwater Management: Runoff Impact of Urban Land Layout with Multi-Level Impervious Surface Coverage,2025,https://doi.org/10.3390/su17083511,14
+causes,Impact of Rainfall Intensity and Rainfall Pattern on Urban Waterlogging in Jianghan Plain： A Case Study of Jingzhou Urban Area,2026,https://doi.org/10.11988/ckyyb.20260164,0
+use,Smart Cities,2017,https://doi.org/10.1201/9781351228480-24,2
+causes,Influence of clogging on the hydrologic performance of a double layer porous asphalt,2018,https://doi.org/10.1080/10298436.2018.1508843,36
+prediction,Flood Forecasting by Using Machine Learning: A Study Leveraging Historic Climatic Records of Bangladesh,2023,https://doi.org/10.3390/w15223970,119
+disagree,The Significance of the Spatial Variability of Rainfall on the Numerical Simulation of Urban Floods,2018,https://doi.org/10.3390/w10020207,44
+prediction,A probabilistic pluvial flood warning model based on nest som using radar reflectivity data,2024,https://doi.org/10.1007/s00477-024-02867-0,0
+prediction,Urban Matanuska Flood Prediction using Deep Learning with Sentinel-2 Images,2021,https://doi.org/10.21203/rs.3.rs-815510/v1,0
+causes,Urban Pluvial Flood Forecasting using Open Data with Machine Learning Techniques in Pattani Basin,2017,https://doi.org/10.1016/j.procs.2017.11.187,103
+prediction,A Universal Urban Flood Risk Model Based on Particle-Swarm-Optimization-Enhanced Spiking Graph Convolutional Networks,2025,https://doi.org/10.3390/su17229973,5
+prediction,Car Route Recommendation Based on Machine Learning Intelligent Traffic Light Status Prediction,2026,https://doi.org/10.1002/adc2.70076,0
+causes,A novel stacked ensemble-based machine learning framework for the prediction of interception efficiency of grate inlets in urban flood drainage systems,2026,https://doi.org/10.2166/wst.2026.372,0
+prediction,Estimating Transient Hydrodynamic Loads and Local Inundation at Urban Buildings Under Bore Impact: Cross-Study Evaluation of a Physically Normalized Ensemble Surrogate,2026,https://doi.org/10.3390/urbansci10120719,0
+data,"2D hydrodynamic modelling for urban flood hazard assessment: the case of Niamey, Niger",2026,https://doi.org/10.1080/19475705.2026.2675778,1
+use,Technical Note: Advances in flash flood monitoring using unmanned aerial vehicles (UAVs),2016,https://doi.org/10.5194/hess-20-4005-2016,218
+data,Applications of Advanced Technologies in the Development of Urban Flood Models,2023,https://doi.org/10.3390/w15040622,24
+use,Designing a Solar-Powered IoT-Based Flood Early Warning System Prototype with Audio-Visual Alarm for Aceh Region,2026,https://doi.org/10.58477/dj.v4i1.386,6
+use,GeoFlood: Large‐Scale Flood Inundation Mapping Based on High‐Resolution Terrain Analysis,2018,https://doi.org/10.1029/2018wr023457,171
+prediction,Comparative analysis of deep learning models for multi-horizon rainfall forecasting in flood-prone tropical highlands,2026,https://doi.org/10.12962/j24068535.v24i2.a1518,0
+use,"Flash Flooding in East Azerbaijan Province, Iran: A Field Report",2019,https://doi.org/10.32598/hdq.4.2.109,5
+causes,"Dynamic Trends of Urban Flooding Mitigation Services in Shenzhen, China",2020,https://doi.org/10.3390/su12114799,26
+causes,Rainfall Flooding in Urban Areas in the Context of Geomorphological Aspects,2020,https://doi.org/10.3390/geosciences10110457,32
+disagree,"High-Resolution Ensemble Precipitation for Pluvial Flood Forecasting in the Urban Data Scarce city of Alexandria, Egypt",2022,https://doi.org/10.5194/egusphere-egu22-2596,1
+prediction,Spatial–Temporal Deep Learning Framework for Flood Susceptibility Classification and Rainfall Forecasting,2026,https://doi.org/10.22034/ewe.2026.587877.2128,0
+causes,Influence of seasonal activities and traffic conditions on the accumulation and particle size distribution of gully pot sediments,2023,https://doi.org/10.1016/j.jenvman.2023.119336,7
+prediction,Sub-Seasonal to Seasonal Reservoir Storage Forecasting Using an Attention-Based Temporal Fusion Transformer,2026,https://doi.org/10.5194/egusphere-egu26-19119,0
+prediction,A Convolutional Neural Network-Weighted Cellular Automaton Model for the Fast Prediction of Urban Pluvial Flooding Processes,2024,https://doi.org/10.1007/s13753-024-00592-4,22
+prediction,"Assessing the Dynamic Resilience of Local Roads: A Case Study of Flooding in Wuhan, China",2022,https://doi.org/10.1155/2022/7303346,11
+use,Early Warning Systems for Urban Flood Resilience,2025,https://doi.org/10.7831/ras.13.4_61,3
+prediction,Analyzing lead time for flood early warning system in the upstream Citarum River,2023,https://doi.org/10.1051/e3sconf/202346702004,8
+data,Mapping of 2021–2022 floods in North America from street photos with artificial intelligence,2023,https://doi.org/10.1680/jsmic.22.00029,2
+causes,Investigating the influence of urban morphology on pluvial flooding: Insights from urban catchments in England (UK),2024,https://doi.org/10.1016/j.scitotenv.2024.176139,36
+disagree,Cross-validation and permutations in MVPA: Validity of permutation strategies and power of cross-validation schemes,2021,https://doi.org/10.1016/j.neuroimage.2021.118145,86
+data,Integrating Machine Learning and Subsurface Characterization for Improved Urban Flood Modelling and Parameter Optimization,2025,https://doi.org/10.9734/ajarr/2025/v19i71083,0
+use,Functionality assessment of road network combining flood roadworthiness and graph topology,2024,https://doi.org/10.1016/j.trd.2024.104354,33
+use,Evaluation of open-source SAR-based flood datasets for flood extent mapping in emergency settings,2025,https://doi.org/10.1016/j.pdisas.2025.100507,7
+data,Modeling Urban Flood Inundation and Recession Impacted by Manholes,2020,https://doi.org/10.3390/w12041160,44
+use,"The Risk Atlas of Mexico City, Mexico: a tool for decision-making and disaster prevention",2021,https://doi.org/10.1007/s11069-021-05059-z,33
+use,Impact of pluvial flooding and adaptation in urban transport systems,2017,https://doi.org/10.25405/ncl.34323546,0
+use,A systematic review of the emergency planning for flash floods response in the Kingdom of Saudi Arabia,2021,https://doi.org/10.47389/36.4.82,16
+causes,A Simplified Representation of Pressure Flow from Surface Slopes in Urban Sewer Systems,2020,https://doi.org/10.3390/w12102778,5
+prediction,Climate change in asset management of infrastructure: A riskbased methodology applied to disruption of traffic on road networks due to the flooding of tunnels,2016,https://doi.org/10.18757/ejtir.2016.16.1.3116,21
+data,A Smart IoT Urban Flood Monitoring System Using a High-Performance Pressure Sensor with LoRaWAN,2024,https://doi.org/10.28991/hij-2024-05-04-04,25
+prediction,The Pluvial Flood Index (PFI): a new instrument for evaluating flash flood hazards and facilitating real-time warning,2026,https://doi.org/10.5194/nhess-26-2673-2026,4
+causes,Water retention by green infrastructure to mitigate urban flooding: a meta-analysis,2025,https://doi.org/10.1080/1573062x.2025.2472325,36
+data,Ensemble learning for enhancing critical infrastructure resilience to urban flooding,2025,https://doi.org/10.1038/s41598-025-20970-2,20
+disagree,Machine Learning Using Hyperspectral Data Inaccurately Predicts Plant Traits Under Spatial Dependency,2018,https://doi.org/10.3390/rs10081263,46
+causes,"Evaluation of land-use, climate change, and low-impact development practices on urban flooding",2021,https://doi.org/10.1080/02626667.2021.1954650,57
+disagree,"Closing the Loop: AI-Enabled Forecasting, Modeling, and Operations for Urban Flood Resilience",2026,https://doi.org/10.2175/193864718825160271,0
+causes,The Effect of Design Rainfall Patterns on Urban Flooding Based on the Chicago Method,2023,https://doi.org/10.3390/ijerph20054245,50
+use,Path Optimization for Multi-Vehicle and Multi-UAV Collaborative Delivery in Flood Rescue Under Road Disruptions: A Case Study of the 2024 Guangdong Flood Disaster,2026,https://doi.org/10.3390/drones10050322,4
+causes,Urban Pluvial Flood Modeling by Coupling Raster-Based Two-Dimensional Hydrodynamic Model and SWMM,2022,https://doi.org/10.3390/w14111760,48
+prediction,A deep learning approach for urban pluvial flood depth estimation using citizen-generated data and physics-based validation,2025,https://doi.org/10.2166/hydro.2025.107,9
+use,A Review of Cutting-Edge Sensor Technologies for Improved Flood Monitoring and Damage Assessment,2024,https://doi.org/10.3390/s24217090,63
+prediction,Development and verification of a real-time stochastic precipitation nowcasting system for urban hydrology in Belgium,2016,https://doi.org/10.5194/hess-20-505-2016,125
+use,"Flood Inundation Mapping at Ungauged Basins Using Coupled Hydrometeorological–Hydraulic Modelling: The Catastrophic Case of the 2006 Flash Flood in Volos City, Greece",2019,https://doi.org/10.3390/w11112328,58
+disagree,Deep Machine Learning-Based Water Level Prediction Model for Colombo Flood Detention Area,2023,https://doi.org/10.3390/app13042194,54
+use,Mapping Geospatial AI Flood Risk in National Road Networks,2024,https://doi.org/10.3390/ijgi13090323,51
+prediction,"Hybrid Approach for Flood Forecasting in Urban Innovation Districts (HIDS–Unicamp): Integrating PCSWMM, Neural Networks, and Explainable Artificial Intelligence",2026,https://doi.org/10.5194/egusphere-egu26-11084,0
+prediction,Quantifying Road-Network Robustness toward Flood-Resilient Transportation Systems,2021,https://doi.org/10.3390/su13063172,70
+disagree,Perspective on uncertainty quantification and reduction in compound flood modeling and forecasting,2022,https://doi.org/10.1016/j.isci.2022.105201,93
+prediction,UrbanFloodBench: Bridging AI and hydrology through benchmarking of coupled 1D–2D urban flood surrogate models,2026,https://doi.org/10.1016/j.envsoft.2026.107154,4
+use,City-scale accessibility of emergency responders operating during flood events,2017,https://doi.org/10.5194/nhess-17-1-2017,132
+data,Leptospirosis—Improving Healthcare Outcomes for a Neglected Tropical Disease,2025,https://doi.org/10.1093/ofid/ofaf035,87
+data,High-Resolution Hydrological-Hydraulic Modeling of Urban Floods Using InfoWorks ICM,2021,https://doi.org/10.3390/su131810259,110
+data,Community Mapping Supports Comprehensive Urban Flood Modeling for Flood Risk Management in a Data-Scarce Environment,2020,https://doi.org/10.3389/feart.2020.00304,48
+data,The rainfall-induced flood prediction on UK National Highways,2026,https://doi.org/10.66408/fr.2026.27108,0
+causes,Flooding in Nigeria drivers vulnerability mapping and climate adaptation strategies a review,2026,https://doi.org/10.1007/s44274-026-01207-z,0
+causes,Hourly rainfall distribution patterns in Java island,2019,https://doi.org/10.1051/matecconf/201927604012,17
+causes,Public Surveillance and the Future of Urban Pluvial Flood Modelling,2019,https://doi.org/10.3929/ethz-b-000397587,2
+causes,Evaluation of drainage efficiency via street inlets under the influence of terrain slope in the course of pluvial urban flood event,2025,https://doi.org/10.1016/j.ejrh.2025.102243,9
+use,Simulation of flash flood peaks in a small and steep catchment using rain‐on‐grid technique,2023,https://doi.org/10.1111/jfr3.12898,40
+use,Urban flooding digital twin system framework,2025,https://doi.org/10.1080/21642583.2025.2460432,61
+data,Estimating flood extent during Hurricane Harvey using maximum entropy to build a hazard distribution model,2019,https://doi.org/10.1111/jfr3.12549,41
+data,High-Resolution Simulation and Monitoring of Urban Flood Processes at the Campus Scale,2021,https://doi.org/10.1061/(asce)he.1943-5584.0002113,12
+prediction,Safer_RAIN: A DEM-Based Hierarchical Filling-&-Spilling Algorithm for Pluvial Flood Hazard Assessment and Mapping across Large Urban Areas,2020,https://doi.org/10.3390/w12061514,56
+prediction,Urban Spatio-Temporal Foundation Models for Climate-Resilient Housing: Scaling Diffusion Transformers for Disaster Risk Prediction,2026,https://doi.org/10.48550/arxiv.2602.06129,1
+prediction,Deep Learning-based Traffic Congestion Prediction for Disaster-Resilient Intelligent Networks,2026,https://doi.org/10.1109/i-smac70384.2026.11747707,0
+disagree,Review of Machine Learning and Deep Learning Techniques for Flood Forecasting,2025,https://doi.org/10.55041/ijsrem55355,1
+causes,"Urban flood hazard in the context of rapid urban growth in the Kathmandu Metropolitan City, Nepal",2026,https://doi.org/10.1007/s44327-026-00219-x,4
+use,Vehicles instability criteria for flood risk assessment of a street network,2016,https://doi.org/10.5194/piahs-373-143-2016,15
+causes,"Urban Pluvial Flood Risk in Romania, in the Context of Floods Directive Implementation",2024,https://doi.org/10.24193/awc2024_05,2
+disagree,Modelling Groundwater Potential of Tropical Hard-Rock Aquifers using Spatial Cross-Validation augmented with Uncertainty and Sensitivity Analysis,2026,https://doi.org/10.21203/rs.3.rs-9249309/v1,0
+disagree,A systematic quantitative review on the performance of some of the recent short-term rainfall forecasting techniques,2022,https://doi.org/10.2166/wcc.2022.302,67
+data,Machine Learning for Flood Resiliency—Current Status and Unexplored Directions,2025,https://doi.org/10.3390/environments12080259,18
+causes,Identification of the relationship between rainfall intensity and the probability of urban flooding in Nganjuk District,2023,https://doi.org/10.1051/e3sconf/202344803031,1
+causes,"Comparing Flood Models From Federal Emergency Management Agency (FEMA), First Street Foundation's Flood Factor, and a Multi-Criteria Decision Analysis (MCDA) to Evaluate Flood Risk in the Rouge River Watershed",2023,https://doi.org/10.7302/7197,2
+causes,Spatiotemporal trends of urban-induced land use and land cover change and implications on catchment surface imperviousness,2023,https://doi.org/10.1007/s13201-023-02029-7,33
+prediction,"Rapid Flood Guidance for flash floods – a trial service for England and Wales, summer 2024",2024,https://doi.org/10.5194/ems2024-1105,0
+use,"Flood-induced traffic congestion and accessibility loss for urban road networks using agent-based simulation: The case study of Bristol, UK",2026,https://doi.org/10.1016/j.ijdrr.2026.106053,10
+data,"Flash flood mortality in Texas’ flash flood alley: compound hazards, evolving challenges, and the imperative for impact-based risk governance",2026,https://doi.org/10.3389/frwa.2026.1832344,1
+causes,"Integrated sustainable drainage and water conservation strategy for cost-effective pluvial flood mitigation in Comoro, Dili, Timor-Leste",2026,https://doi.org/10.55749/ijewre.v1i1.170,0
+use,Vehicle-to-Vehicle Flooding Datasets using MK5 On-board Unit Devices,2024,https://doi.org/10.1038/s41597-024-04173-4,5
+disagree,A stochastic rain-on-grid framework for handling spatio-temporal rainfall uncertainty in impact-based flood nowcasting,2026,https://doi.org/10.1016/j.ijdrr.2026.105998,12
+data,Validation of 2D shock capturing flood models around a surcharging manhole,2017,https://doi.org/10.1080/1573062x.2017.1279193,40
+disagree,Joint leave-group-out cross-validation in Bayesian spatial models,2025,https://doi.org/10.48550/arxiv.2504.15586,2
+data,Managing flash flood crises with cultural perspectives: A user-centric feature identification study,2025,https://doi.org/10.1371/journal.pone.0318996,6
+data,"Urban Flood-Related Remote Sensing: Research Trends, Gaps and Opportunities",2022,https://doi.org/10.3390/rs14215505,64
+causes,Study on Development of Design Rainfall for Stormwater Management System in an Urban Catchment,2023,https://doi.org/10.1007/978-3-031-29394-8_20,0
+disagree,Integration of Artificial Intelligence and HEC-RAS for Rapid Flood Inundation Prediction and Risk Assessment | IJET,2026,https://doi.org/10.5281/zenodo.21636693,0
+data,Another burden on overburdened communities in Chicago: a call for action,2026,https://doi.org/10.1088/1748-9326/ae96c7,0
+causes,Using Geospatial Technology to Investigate The Effects of Impervious Surfaces on Flooding in Mumbai,2021,https://doi.org/10.70121/001c.121616,0
+disagree,Assessment of Rainfall Forecasts and Flood Risk in a Coastal Urban Catchment Considering Different Urban Canopy Scenarios,2025,https://doi.org/10.1111/jfr3.70028,3
+prediction,Outrunning flash floods: improving forecasts for better preparedness,2025,https://doi.org/10.5194/ems2025-676,0
+use,Investigating the Effects of Autonomy-Supportive Language on Warning Fatigue in Texas Flood Alerts,2026,https://doi.org/10.26153/tsw/64071,0
+use,Urban Resilience to Flooding: Triangulation of Methods for Hazard Identification in Urban Areas,2020,https://doi.org/10.3390/su12062227,36
+disagree,Revealing the impact of spatial bias in survey design for habitat mapping: A tale of two sampling designs,2024,https://doi.org/10.1016/j.rsase.2024.101327,14
+data,Integrated Hydrological-Hydraulic Model for Flood Simulation in Tropical Urban Catchment,2019,https://doi.org/10.3390/su11236700,68
+causes,Urban Flood and Waterlogging Susceptibility Assessment for Chandigarh,2026,https://doi.org/10.5281/zenodo.21194750,0
+causes,Flooding: Contributing factors to residential flood damage in Canada,2025,https://doi.org/10.1016/j.ijdrr.2025.105348,6
+causes,"When People Meet Floods: Time‐Varying Population Exposure to Urban Pluvial Flooding in Rome, Italy",2026,https://doi.org/10.1111/jfr3.70270,0
+prediction,"FURBAS - Development and implementation of an efficient and user-friendly model chain for early warning of urban flash floods in Hanover, Germany",2026,https://doi.org/10.71573/dr9zby76,0
+disagree,Evaluating the Benefits of Flood Warnings in the Management of an Urban Flood-Prone Polder Area,2023,https://doi.org/10.3390/hydrology10120238,3
+prediction,Agent Based Modeling for Flood Inundation Mapping and Rerouting,2020,https://doi.org/10.1016/j.procs.2020.02.279,10
+data,"Detection of Coastal Flooding With TinyCamML: A Low‐Cost, Privacy‐Preserving Cellular‐Connected Camera With Onboard ML",2026,https://doi.org/10.1029/2025wr042023,3
+use,Comparing flood forecasting and early warning systems in northwestern Europe,2026,https://doi.org/10.5194/nhess-26-1457-2026,16
+data,Identifying environmental risk factors and their use in predicting zoonotic diseases,2020,https://doi.org/10.17077/etd.005728,0
+causes,Effect of Temporal Resolution of Rainfall on Simulation of Urban Flood Processes,2018,https://doi.org/10.3390/w10070880,39
+data,Coastal Flood Modeling Challenges in Defended Urban Backshores,2018,https://doi.org/10.3390/geosciences8120450,120
+prediction,End-to-End Graph Neural Networks for Real-Time Hydraulic Prediction in Stormwater Systems,2025,https://doi.org/10.5194/egusphere-2025-3655,11
+disagree,Enhancing Flood Prediction in Urban Areas: A Machine Learning Approach for Makassar City,2025,https://doi.org/10.48084/etasr.9402,16
+causes,Review of the hydraulic capacity of urban grate inlet: a global and Latin American perspective,2021,https://doi.org/10.2166/wst.2021.151,22
+data,Flood Susceptibility Assessment in Urban Areas via Deep Neural Network Approach,2024,https://doi.org/10.3390/su16177489,47
+causes,"Urban Flooding in Vancouver, Canada",2023,https://doi.org/10.55544/ijrah.3.2.11,1
+data,"Urban flood susceptibility mapping based on social media data in Chengdu city, China",2022,https://doi.org/10.1016/j.scs.2022.104307,146
+causes,SENTINEL-2 IMAGERY FOR MAPPING AND MONITORING IMPERVIOUSNESS IN URBAN AREAS,2019,https://doi.org/10.5194/isprs-archives-xlii-1-w2-43-2019,97
+use,Resilience of urban public electric vehicle charging infrastructure to flooding,2022,https://doi.org/10.1038/s41467-022-30848-w,94
+disagree,Editorial: Broadening the Use of Machine Learning in Hydrology,2021,https://doi.org/10.3389/frwa.2021.681023,137
+prediction,Flood Protection in Urban Environment,2023,https://doi.org/10.36250/01052_14,0
+use,Cross-domain flood risk assessment for smart cities using dynamic knowledge graphs,2023,https://doi.org/10.1016/j.scs.2023.105113,80
+prediction,A deep-learning-technique-based data-driven model for accurate and rapid flood predictions in temporal and spatial dimensions,2023,https://doi.org/10.5194/hess-27-1791-2023,119
+data,Assessing The Spatially Heterogeneous Impact of Recurrent Flooding On Accessibility: A Case Study of The Hampton Roads Region:Part 2 Transit Accessibility,2024,https://doi.org/10.48550/arxiv.2402.03335,0
+use,Instability threshold of vehicles in floodwaters based on CFD,2025,https://doi.org/10.13928/j.cnki.wrahe.2025.01.002,0
+prediction,Training Issues in Classifying Urban Flood Object Detection – A Deep Learning Study,2024,https://doi.org/10.12912/27197050/191861,5
+prediction,Urban surface water flood modelling – a comprehensive review of current models and future challenges,2021,https://doi.org/10.5194/hess-25-2843-2021,426
+causes,Strategic deployment of nature-based solutions for urban flood management in high-density urban landscapes,2025,https://doi.org/10.1016/j.ecolind.2025.113681,45
+causes,Assessment of Storm Floods in a Small Tropical Andean Basins,2022,https://doi.org/10.3389/fclim.2022.760894,4
+causes,Multifactor analysis of urban pluvial flooding using a comprehensive vulnerability index,2025,https://doi.org/10.4102/jamba.v17i1.1835,4
+prediction,"A hybrid CNN-LSTM surrogate model for hyper-resolution spatiotemporal flood forecasting in Norfolk, Virginia",2026,https://doi.org/10.1016/j.ejrh.2026.103234,17
+causes,Modeling historical floods of the Saar,2021,https://doi.org/10.70675/72515f20za737z4865zaa89zc3311c1db257,0
+causes,Exploring how economic level drives urban flood risk,2025,https://doi.org/10.1038/s41467-025-60267-6,94
+data,State-of-the-Art Techniques for Real-Time Monitoring of Urban Flooding: A Review,2024,https://doi.org/10.3390/w16172476,35
+prediction,Threshold Effects and Generalization Bias in AI-based Urban Pluvial Flood Prediction: Insights from a Dataset Design Perspective,2025,https://doi.org/10.5194/egusphere-2025-4125,1
+data,Vehicle Geometry-Aware Flooding Depth Estimation From Traffic Images,2026,https://doi.org/10.1109/access.2026.3746267,0
+prediction,A standardized rainfall extremity index for equitable flash-flood warning in South Korea,2026,https://doi.org/10.5194/egusphere-2026-5690,0
+use,Evaluating the effect of urban flooding on spatial accessibility to emergency shelters based on social sensing data,2023,https://doi.org/10.1111/tgis.13127,12
+prediction,Comparative Evaluation of Deep Learning–Based Super–Resolution Models for Urban Flood Mapping,2025,https://doi.org/10.1111/jfr3.70144,2
+use,Delay-constrained flooding in extremely low-duty-cycle sensor networks,2019,https://doi.org/10.1177/1550147719840225,0
+prediction,A multi-strategy-mode waterlogging-prediction framework for urban flood depth,2022,https://doi.org/10.5194/nhess-22-4139-2022,28
+data,FlowsDT: A geospatial digital twin for navigating urban flood dynamics,2026,https://doi.org/10.1016/j.compenvurbsys.2026.102414,27
+causes,Delineation of the Flooded Areas in Urban Environments Based on a Simplified Approach,2022,https://doi.org/10.3390/app12063174,6
+disagree,A comparative assessment of machine and deep learning applications in river modeling,2026,https://doi.org/10.3389/frwa.2026.1761746,0
+causes,Reducing Urban Flood Risk Through Building- and Lot-Scale Flood Mitigation Approaches: Challenges and Opportunities,2021,https://doi.org/10.3389/frwa.2021.689202,56
+use,Evolution of Urban Flooding in China,2020,https://doi.org/10.5194/piahs-383-193-2020,15
+causes,Linking a Storm Water Management Model to a Novel Two-Dimensional Model for Urban Pluvial Flood Modeling,2020,https://doi.org/10.1007/s13753-020-00278-7,77
+use,Architectural Interventions for Enhancing Urban Resilience and Reducing Flood Vulnerability in African Cities,2019,https://doi.org/10.64388/irev2i8-1712238,96
+causes,"Effects of Earthquakes on Flood Hazards: A Case Study From Christchurch, New Zealand",2020,https://doi.org/10.3390/geosciences10030114,38
+use,Impact-Based Flood Early Warning for Rural Livelihoods in Uganda,2023,https://doi.org/10.1175/wcas-d-22-0089.1,11
+disagree,Quantifying Uncertainty in Flash Flood Forecasting using Ensemble Methods and Sensitivity Analysis,2025,https://doi.org/10.5194/egusphere-egu25-11063,0
+prediction,A spatial Bayesian network model to assess the benefits of early warning for urban flood risk to people,2016,https://doi.org/10.5194/nhess-16-1323-2016,52
+prediction,Efficient Rainfall Forecasting Using Sequential Momentum-Based Artificial Neural Networks for Urban Flood Management,2026,https://doi.org/10.3844/jcssp.2026.1231.1253,1
+disagree,Enhancing digital mapping of soil organic carbon through spatial modeling and validation,2026,https://doi.org/10.1038/s41598-026-39496-2,9
+prediction,BNDNN: Batch Normalization Based Deep Neural Network for Predicting Flood in Urban Areas,2021,https://doi.org/10.21203/rs.3.rs-1027530/v1,4
+data,Low-Cost Inkjet-Printed Wireless Sensor Nodes for Environmental and Health Monitoring Applications,2016,https://doi.org/10.25781/kaust-p24g8,1
+causes,Analysis of Effect of Rainfall Patterns on Urban Flood Process by Coupled Hydrological and Hydrodynamic Modeling,2019,https://doi.org/10.1061/(asce)he.1943-5584.0001867,85
+causes,Urban green spaces and flood disaster management: toward sustainable urban design,2025,https://doi.org/10.3389/fpubh.2025.1583978,66
+use,A Risk-Based Model for Real-Time Flood Control Operation of a Cascade Reservoir System under Emergency Conditions,2018,https://doi.org/10.3390/w10020167,33
+causes,"Impact assessment of climate change on rainfall Intensity Duration Frequency curve -Swat district, Khyber Pakhtunkhwa",2024,https://doi.org/10.30574/wjaets.2024.13.2.0590,0
+prediction,Flood Detection Based on Unmanned Aerial Vehicle System and Deep Learning,2022,https://doi.org/10.1155/2022/6155300,38
+causes,UNDERSTANDING THE ROLE OF LAW IN ADDRESSING URBAN FLOODS,2026,https://doi.org/10.69953/nurs.v10i4.597,0
+causes,Exploring the application of topographic indices in urban areas as indicators of pluvial flooding locations,2019,https://doi.org/10.1002/hyp.13628,63
+use,Capacitated Vehicle Routing Problem Under Deadlines: An Application to Flooding Crisis,2022,https://doi.org/10.1109/access.2022.3170446,13
+causes,Assessing Flood Mitigation Capacity of Thac Gian-Vinh Trung Lakes in Central Da Nang,2026,https://doi.org/10.1088/1755-1315/1674/1/012004,0
+causes,Efficacy of Infiltration Facilities to Prevent Urban Pluvial Flooding,2022,https://doi.org/10.21203/rs.3.rs-2262255/v1,1
+causes,An Integrated Approach for Urban Pluvial Flood Risk Assessment at Catchment Level,2022,https://doi.org/10.3390/w14132000,22
+prediction,Pluvial–fluvial compound flooding: Risk assessment and implications,2026,https://doi.org/10.25932/publishup-69972,0
+use,Decision support system for flood risk reduction policies: The case of a flood protection measure in the area of Vicenza,2021,https://doi.org/10.1017/dap.2021.23,18
+prediction,A Hybrid Deep Learning Framework for Real-Time Urban Flood Prediction Using Multi-Source Geospatial Data,2026,https://doi.org/10.1109/icpcsn68523.2026.11544015,0
+causes,"The Hydrologic Role of Urban Green Space in Mitigating Flooding (Luohe, China)",2018,https://doi.org/10.3390/su10103584,89
+prediction,"Research on the Impact of Heavy Rainfall Flooding on Urban Traffic Network Based on Road Topology: A Case Study of Xi’an City, China",2023,https://doi.org/10.3390/land12071355,20
+data,Leveraging Deep Learning Model for Emergency Situations Detection On Urban Road Using Images From CCTV Cameras,2022,https://doi.org/10.1109/iceet56468.2022.10007352,7
+prediction,Predicting Urban Flooding Due to Extreme Precipitation Using a Long Short-Term Memory Neural Network,2022,https://doi.org/10.3390/hydrology9060105,37
+causes,Distribution of surface imperviousness in small urban catchments predicts runoff peak flows and stream flashiness,2017,https://doi.org/10.1002/hyp.11230,79
+use,Evaluating 2021 extreme flash flood of Teesta River,2023,https://doi.org/10.2166/nh.2023.122,18
+causes,A model-based analysis for trapping suspended sediment in stormwater inlets of urban drainage network,2024,https://doi.org/10.1016/j.jenvman.2024.121756,7
+use,Analysis of disaster resilience of urban planning facilities on urban flooding vulnerability,2020,https://doi.org/10.4491/eer.2019.529,40
+prediction,Surrogate-guided road reopening sequencing under urban flooding with budgeted user-equilibrium correction,2026,https://doi.org/10.1038/s41598-026-81825-y,0
+use,A New Semi-Empirical Model to Predict Vehicle Instability in Urban Flooding,2025,https://doi.org/10.3390/w18010080,4
+causes,Drainage Network Generation for Urban Pluvial Flooding (UPF) Using Generative Adversarial Networks (GANs) and GIS Data,2025,https://doi.org/10.3390/su17104380,7
+disagree,Daily precipitation grids for Austria since 1961—development and evaluation of a spatial dataset for hydroclimatic monitoring and modelling,2017,https://doi.org/10.1007/s00704-017-2093-x,218
+causes,Intensification of sub-daily rainfall extremes in a low-rise urban area,2022,https://doi.org/10.1016/j.uclim.2022.101124,72
+prediction,Can we now predict flash floods globally and up to medium-ranges?,2024,https://doi.org/10.5194/ems2024-1064,0
+disagree,Adaptive Blending Method of Radar-Based and Numerical Weather Prediction QPFs for Urban Flood Forecasting,2019,https://doi.org/10.3390/rs11060642,48
+causes,Interaction between storm water conduit and surface flow for urban flood inundation modelling,2016,https://doi.org/10.2495/sdp-v12-n1-133-143,4
+prediction,Improving radar-based rainfall nowcasting by a nearest-neighbour approach – Part 1: Storm characteristics,2022,https://doi.org/10.5194/hess-26-1631-2022,15
+use,Urban Flood Hazard Assessment and Management Practices in South Asia: A Review,2023,https://doi.org/10.3390/land12030627,164
+data,Innovative Characterization and Comparative Analysis of Water Level Sensors for Enhanced Early Detection and Warning of Floods,2023,https://doi.org/10.3390/jlpea13020026,25
+use,"Simulation of an urban flash flood: the 2017 flood event in Mandra, Attica",2022,https://doi.org/10.30955/gnc2021.00524,1
+use,Dams or ponds classification based on a new criterion to assess potential flood damage to roads in case of failure,2023,https://doi.org/10.1007/s11069-023-05875-5,15
+prediction,Physics-Guided Deep Learning for Spatiotemporal Evolution of Urban Pluvial Flooding,2025,https://doi.org/10.3390/w17081239,23
+use,"Artificial Intelligence In Disaster Prediction: A Review Of Flood, Earthquake And Wildfire Forecasting With Machine Learning And Early Warning Dashboards",2026,https://doi.org/10.5281/zenodo.24217730,0
+data,Climate-Related Extreme Weather and Urban Mental Health: A Traditional and Bayesian Meta-Analysis,2026,https://doi.org/10.3390/earth7010014,2
+causes,An Experimental Analysis of Pervious Concrete Side Drains to Avoid Urban Water Logging,2020,https://doi.org/10.17577/ijertv9is050074,1
+use,Real-Time Flood Mapping on Client-Side Web Systems Using HAND Model,2021,https://doi.org/10.3390/hydrology8020065,100
+data,Green infrastructure: The future of urban flood risk management?,2021,https://doi.org/10.1002/wat2.1560,244
+causes,Evaluating the Influence of Imperviousness on Urban Runoff and Drainage System Efficiency,2026,https://doi.org/10.5194/egusphere-egu26-14413,0
+data,Scalable flood inundation mapping using deep convolutional networks and traffic signage,2023,https://doi.org/10.1007/s43762-023-00090-1,11
+use,Impacts of Urban Floods on Road Connectivity - A Review and Systematic Bibliometric Analysis,2021,https://doi.org/10.12944/cwe.16.2.22,25
+prediction,A New Integrated Scheme for Urban Road Traffic Flood Control Using Liquid Air Spray/Vaporization Technology,2020,https://doi.org/10.3390/su12072733,4
+prediction,Unraveling the complexities of urban fluvial flood hydraulics through AI,2022,https://doi.org/10.1038/s41598-022-23214-9,48
+data,Utilising social media data to evaluate urban flood impact in data scarce cities,2023,https://doi.org/10.1016/j.ijdrr.2023.103780,76
+prediction,Rapid high-resolution impact-based flood early warning is possible with RIM2D: a showcase for the 2023 pluvial flood in Braunschweig,2025,https://doi.org/10.5194/nhess-25-1737-2025,14
+causes,Assessing Permeable Pavements and Urban Layouts Designed to Absorb Stormwater and Mitigate Flood Risks,2026,https://doi.org/10.55041/ijsmt.v2i11.027,0
+use,"Physical Flood Vulnerability Mapping Applying Geospatial Techniques in Okazaki City, Aichi Prefecture, Japan",2017,https://doi.org/10.3390/urbansci1010007,205
+disagree,"Cross-validation of the DEM obtained using LuTan-1 SAR satellites: A case study in Guyuan County, China",2026,https://doi.org/10.5194/isprs-annals-xi-1-2026-131-2026,0
+prediction,Hypertuned temporal fusion transformer for multi-horizon time series forecasting of dam level in hydroelectric power plants,2024,https://doi.org/10.1016/j.ijepes.2024.109876,84
+disagree,A deep learning model coupled with metaheuristic optimization for urban rainfall prediction,2024,https://doi.org/10.1016/j.jhydrol.2024.132596,34
+use,Urban Flood Risk and Resilience: How Can We Protect Our Cities from Flooding?,2025,https://doi.org/10.3390/hydrology12040078,20
+causes,Flood prediction in urban areas based on machine learning considering the statistical characteristics of rainfall,2025,https://doi.org/10.1016/j.pdisas.2025.100415,42
+prediction,Dynamic flood risk prediction in Houston: a multi-model machine learning approach,2024,https://doi.org/10.1080/10106049.2024.2432866,9
+data,AI-Safe Transportation: Real-Time Incident Detection and Alerting System in Smart Cities,2023,https://doi.org/10.1109/icicis58388.2023.10391134,8
+use,Moderate flood level scenarios—Synthetic storm-driven flood-inundation maps for coastal communities in 10 New Jersey counties,2023,https://doi.org/10.3133/sir20235005,0
+prediction,Integrating WRF forecasts at different scales for pluvial flood forecasting using a rainfall threshold approach and a real-time flood model,2025,https://doi.org/10.1016/j.jhydrol.2025.132891,14
+causes,PLUVIAL FLOODS. EFFECT OF CLIMATE CHANGE ON THE SEWER NETWORKS OPERATION.,2021,https://doi.org/10.5593/sgem2021/3.1/s12.31,1
+causes,"Development of Updated Intensity-Duration-Frequency (IDF) Curves Using Bias-Corrected IMERG Satellite Data for Urban Flood Management at the Bohicon Synoptic Station, Benin",2025,https://doi.org/10.4236/ojmh.2026.161005,2
+data,"A rainfall threshold‐based approach to early warnings in urban data‐scarce regions: A case study of pluvial flooding in Alexandria, Egypt",2021,https://doi.org/10.1111/jfr3.12702,68
+use,Urban flood damage claim analyses for improved flood damage assessment,2022,https://doi.org/10.1016/j.ijdrr.2022.103099,26
+use,Vehicle Route Planning for Relief Item Distribution under Flood Uncertainty,2024,https://doi.org/10.3390/app14114482,20
+use,Flash Flood Reconstruction and Analysis—A Case Study Using Social Data,2023,https://doi.org/10.3390/cli11010020,5
+causes,"Climate change, urban flooding and the politics of elite-led urban expansion in Islamabad: A political ecology study of state power, land use, and flood vulnerability",2026,https://doi.org/10.71085/rjhsa.04.04.141,0
+data,IoT-based Manhole Monitoring with Street Light Alerts for Urban Safety,2024,https://doi.org/10.1109/iceca63461.2024.10800836,1
+prediction,Assessing flood resilience in urban drainage networks using deep learning–based hydraulic predictions,2026,https://doi.org/10.5194/egusphere-egu26-4692,0
+use,Strengthening Namibia’s Flood Early Warning System through a Critical Gap Analysis,2022,https://doi.org/10.3390/su15010524,32
+causes,"Comprehensive Understanding the Disaster-Causing Mechanism, Governance Dilemma and Targeted Countermeasures of Urban Pluvial Flooding in China",2021,https://doi.org/10.3390/w13131762,23
+causes,A Coupled 1D-2D Hydrodynamic Model for Urban Flood Inundation,2017,https://doi.org/10.1155/2017/2819308,107
+data,High-resolution flood modeling of urban areas using MSN_Flood,2017,https://doi.org/10.1016/j.wse.2017.10.003,45
+causes,Spatiotemporal Classification of Short-Duration Heavy Rainfall in Beijing Using K-Shape Clustering,2025,https://doi.org/10.3390/w17070968,6
+data,SMART FLOOD PREVENTION: A REVIEW OF CUTTING-EDGE DATA SCIENCE MODELS FOR EARLY URBAN FLOOD DETECTION AND RESPONSE SYSTEMS,2025,https://doi.org/10.71146/kjmr620,1
+use,"Urban Flooding in Tier-2 Indian Cities: A Qualitative Exploration of Causes, Impacts and Mitigation Strategies",2025,https://doi.org/10.25303/1810da090096,0
+disagree,Participant-Aware Model Validation for Repeated-Measures Data: Comparative Cross-Validation Study,2026,https://doi.org/10.2196/87728,49
+causes,Impervious Surfaces from High Resolution Aerial Imagery: Cities in Fresno County,2024,https://doi.org/10.31979/mti.2024.2257,1
+causes,Effect Of Urbanization On Flood - A Review With Recent Flood In Chennai (India),2016,https://doi.org/10.5281/zenodo.57002,19
+causes,Urban flood and waterlogging and causes analysis in Beijing,2019,https://doi.org/10.14042/j.cnki.32.1309.2019.02.001,15
+data,"Towards urban flood susceptibility mapping using data-driven models in Berlin, Germany",2022,https://doi.org/10.1080/19475705.2022.2097131,114
+use,Social media emotion signals for urban flood risk communication: evidence from the 2024 Guilin flood in China,2026,https://doi.org/10.1016/j.crm.2026.100835,0
+use,CAUSES AND IMPACTS OF FLASH FLOODS ON LIVES AND LIVELIHOODS IN HIRSHABELLE STATE OF SOMALIA,2023,https://doi.org/10.26480/efcc.01.2023.51.55,1
+data,Development of a Sensor-Based Flood Early Warning System with Rainfall and Water Level Monitoring,2026,https://doi.org/10.13189/cea.2026.140314,0
+causes,Drainage system obstructions in real time simulation and its impacts on urban floods modelling,2026,https://doi.org/10.71573/vv3r2x37,0
+use,Optimizing sensor location for the parsimonious design of flood early warning systems,2024,https://doi.org/10.1016/j.hydroa.2024.100182,20
+causes,Assessment of the drainage systems performance in response to future scenarios and flood mitigation measures using stormwater management model,2023,https://doi.org/10.1016/j.cacint.2023.100111,103
+causes,"Fast flood modelling for pluvial flood management in Innsbruck, Austria",2025,https://doi.org/10.5194/egusphere-egu25-6551,0
+disagree,A dissimilarity-adaptive cross-validation method for evaluating geospatial machine learning predictions with clustered samples,2025,https://doi.org/10.1016/j.ecoinf.2025.103287,14
+disagree,Empirical investigation of multi-source cross-validation in clinical ECG classification,2024,https://doi.org/10.1016/j.compbiomed.2024.109271,77
+prediction,Spatiotemporal urban flood expansion and propagation by the percentage of nodes in flood assessment (PNFA),2026,https://doi.org/10.2166/nh.2026.046,0
+prediction,A Surrogate Model for Shallow Water Equations Solvers with Deep Learning,2023,https://doi.org/10.1061/jhend8.hyeng-13190,31
+prediction,Rapid Flood Guidance for flash floods – an operational service for England and Wales in summer 2025,2025,https://doi.org/10.5194/egusphere-egu25-14408,0
+causes,Control of Runoff Peak Flow for Urban Flooding Mitigation,2021,https://doi.org/10.3390/w13131796,14
+causes,Environmental Aspects of Climate Change: Urban Flooding in the Canadian Prairies,2024,https://doi.org/10.29173/topo58,2
+causes,Potential secondary effects of in‐stream wood structures installed for natural flood management: A conceptual model,2021,https://doi.org/10.1002/wat2.1546,33
+causes,Time-series framework integrating rainfall and satellite soil moisture for multi-scale urban flood risk assessment,2026,https://doi.org/10.1016/j.jag.2026.105470,3
+use,Entropy-Constrained Strategy Optimization in Urban Floods: A Multi-Agent Framework with LLM and Knowledge Graph Integration,2025,https://doi.org/10.48550/arxiv.2508.14654,2
+disagree,Developing surface water flood forecasting capabilities in Scotland: an operational pilot for the 2014 Commonwealth Games in Glasgow,2016,https://doi.org/10.1111/jfr3.12281,50
