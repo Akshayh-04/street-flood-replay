@@ -1,11 +1,11 @@
-=# Can we tell a city which street corners will flood before the storm?
+# Can we tell a city which street corners will flood before the storm?
 
 First pass, 2026-12-21. City: New York, because it publishes measured street flood depths.
 "Found" means a source or our own data shows it. "Guess" means it still needs checking.
 
 ## Short answer
 **Can we tell a city which corners will flood before the storm?** Partly.
-- **Corners with a flood history: yes, usefully.** Checking the 20% of corners with the worst flood record found 54% of 2026's floods (range 42 to 68%, from 18 storms). Luck finds 20%.
+- **Corners with a flood history: yes, usefully.** Checking the 20% of corners with the worst flood record found 48% of the floods in 2025 and 2026 (range 39 to 61%, from 28 storms). Luck finds 20%. The best model with the same record found 44%, a tie. See the eighth pass.
 - **Corners with no history: not yet.** Seven models, including three neural networks, did no better than past 311 calls (about 30%).
 - **Six hours ahead: a rain forecast tells you which storm, not which corner.** See the sixth pass.
 - **A live radar map is too late.** Water usually starts rising before the model flags the corner.
@@ -234,7 +234,7 @@ City staff in a UK study wanted 6 to 36 hours of warning and emergency services 
 | Blend of three | 24% | 47% | 49% |
 
 - Before a storm, no model beat 311 calls at new corners. All ranges include zero or worse.
-- At corners with history, the simple list had the best score. Its lead over the blend and boosted trees could be chance. Boosted trees were better at a different job: picking the worst 5% of all corner-and-storm pairs (29% against 21%).
+- At corners with history, the simple list had the best score in 2026. It did not in 2025 (see the eighth pass). Its lead over the blend and boosted trees could be chance. Boosted trees were better at a different job: picking the worst 5% of all corner-and-storm pairs (29% against 21%).
 - The random forest's 53% is the best of many tries, so expect a little less in real use.
 - Neural networks need far more than 379 floods.
 
@@ -278,6 +278,27 @@ Trained before 2026, tested on 2026. Share of floods found by checking 20% of co
 
 The plain list of past floods found 54%, and list x exact rain found 63%. Nobody has the exact rain before a storm, so the last column is a ceiling. Plain accuracy is misleading: always answering "dry" is right 98.4% of the time.
 
+## Eighth pass: does the 2026 result hold in 2025?
+Not fully. The same models and settings, trained before 2025 and tested on 2025. Code: `src/year_test.py`, `src/more_checks.py`.
+
+| Method | 2025 (83 floods) | 2026 (239 floods) | Both years |
+|---|---|---|---|
+| List of past floods | 31% | 54% | 48% (39 to 61%) |
+| 311 flood calls | 24% | 34% | 32% (26 to 39%) |
+| Best model, no flood record (boosted trees) | 34% | 34% | 34% (28 to 42%) |
+| Blend of three, with record | 37% | 47% | 44% (38 to 52%) |
+| Boosted trees, with record | 37% | 44% | 42% (35 to 52%) |
+| Blend of three, with record and exact rain | 49% | 68% | 63% (55 to 77%) |
+
+- **The list and the best models with the record are tied.** Over both years the gap between the list and the blend is -5 to 16 points.
+- One storm caused 61 of the 83 floods in 2025, so neither year is strong evidence alone.
+- **The forecast finding held.** With the exact rain, every model passed the list in both years.
+- **Blind spot.** In 2026 the list caught 130 of 160 floods at corners that had flooded before, and 0 of 79 at corners that had not. In 2025, 57 of 83 floods were a corner's first.
+- **Some concentration is luck.** The worst 20% of corners had 81% of all floods. If every corner were equally risky, it would still be about 56%.
+- **A different score favors models.** Flagging the riskiest 5% of cases in a year, boosted trees with the record found 47% and 29%, against 11% and 21% for the list. The models see the forecast and the list does not.
+- **Leak check.** Trained on shuffled answers, the models found 21 to 30%, near luck.
+- **Small peeks.** Corners needed 0.2 inches of real rain to count (97% kept in 2026 flood storms). The main test adds up the forecast over the storm's true length, which helps the models.
+
 ## Is a live map useful? The critical view
 **For:** emergency managers do use live flood data. Drivers face real danger: over 60% of US flash flood deaths from 1996 to 2014 involved vehicles.
 
@@ -291,7 +312,7 @@ The plain list of past floods found 54%, and list x exact rain found 63%. Nobody
 **Verdict: do not build a live-map company on this.** Keep the replay as a demo of what was learned.
 
 ## What is worth trying next
-**A pre-storm trouble-corner list for cities with no sensors.** The best evidence here says history beats models. Most cities have no measured history, only 311 calls that miss about two thirds of ordinary floods. The open problem is building that history cheaply.
+**A pre-storm trouble-corner list for cities with no sensors.** The best evidence here says a flood record is worth more than any other data we had. Most cities have no measured history, only 311 calls that miss about two thirds of ordinary floods. The open problem is building that history cheaply.
 
 1. Talk to 5 drainage or emergency workers. Ask how they choose drains today.
 2. Send the San Francisco cleaning-records request.

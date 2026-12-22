@@ -21,7 +21,9 @@
     # predicted tides: NOAA station 8518750, saved as data/raw/early/tide_plan_YEAR.csv
     .venv/bin/python src/early_test.py         # what is knowable 6 hours ahead
     .venv/bin/python src/history_test.py       # models with and without the flood record
+    .venv/bin/python src/year_test.py          # the same test on 2025, plus both years together
     .venv/bin/python src/paper_checks.py       # extra checks for the paper
+    .venv/bin/python src/more_checks.py        # other years, luck, bad labels, nearby sensors
     .venv/bin/python src/paper_figures.py
     .venv/bin/python src/export_site.py       # data for the web page
     .venv/bin/python src/export_background.py

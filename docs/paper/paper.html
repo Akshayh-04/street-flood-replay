@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<title>The Best Guide to the Next Street Flood Is the Last One</title>
+<title>A Plain List of Past Floods Keeps Up With Machine Learning</title>
 <meta name="author" content="Akshay Hariharan">
 <style>
 @page { size: letter; margin: 0.8in 0.75in 0.8in;
   @top-left { content: "Hariharan"; font: 600 8pt "Avenir Next", sans-serif; color: #0f5e96; }
-  @top-right { content: "The next street flood"; font: 8pt "Avenir Next", sans-serif; color: #66757f; }
+  @top-right { content: "A plain list of past floods"; font: 8pt "Avenir Next", sans-serif; color: #66757f; }
   @bottom-right { content: counter(page); font: 600 8.5pt "Avenir Next", sans-serif; color: #17242d; } }
 @page :first { margin-top: 0.6in; @top-left { content: ""; } @top-right { content: ""; } }
 * { box-sizing: border-box; }
@@ -35,16 +35,16 @@ ol.refs { padding-left: 15pt; margin: 0; font-size: 7.9pt; line-height: 1.38; } 
 </style></head><body>
 <header>
 <p class="kind sans"><span>Research paper</span><span>December 2026</span></p>
-<h1>The Best Guide to the Next Street Flood Is the Last One</h1>
-<p class="deck sans">I tested seven machine learning models against a plain list of past floods on 429 New York City street corners. The list won, until I gave the models something no forecast can.</p>
+<h1>A Plain List of Past Floods Keeps Up With Machine Learning</h1>
+<p class="deck sans">I tested seven machine learning models against a plain list of past floods on 429 New York City street corners. It came out about even, until I gave the models something no forecast can.</p>
 </header>
 <div class="top">
 <aside class="sans"><p><b>Akshay Hariharan</b></p><p>Political Science and Data Science, University of California, Berkeley</p>
-<p>Keywords: street flooding, flood sensors, machine learning, rain forecasts, New York City</p><p><a href="https://github.com/Akshayh-04/street-flood-replay">Code and results on GitHub</a></p></aside>
-<p class="abstract">Before a big storm, a city has to decide which streets to check. I wanted to know if machine learning could make that choice well. I used 379 street floods measured by sensors in New York City from 2021 to 2026, trained seven models on the earlier storms, and tested them on 2026. Given everything except a corner's own flood record, the models found 23 to 34% of floods by checking a fifth of the corners. A plain list of corners that flooded before found 54%. Adding the record to the models brought them up to 37 to 46%. When I handed them the exact rain that fell, they reached 61 to 69%. So the models can learn, but the rain forecast is too blurry to point to a corner. Six hours ahead, a forecast is still good at saying which storms are dangerous. Cities should keep a flood list, and use the forecast to decide when to open it.</p>
+<p>Keywords: street flooding, flood sensors, machine learning, rain forecasts, New York City</p><p><a href="https://github.com/Akshayh-04/street-flood-replay">Code and results on GitHub</a></p><p>Revised December 22, 2026. The first version tested only 2026 and said the list won. Adding 2025 made it a tie.</p></aside>
+<p class="abstract">Before a big storm, a city has to decide which streets to check. I wanted to know if machine learning could make that choice well. I used 379 street floods measured by sensors in New York City from 2021 to 2026. I trained seven models on earlier storms and tested them on 2025 and then on 2026. Each method picked a fifth of the corners in each storm. Over both years, a plain list of corners that flooded before found 48% of the floods. The best model without a flood record found 34%. Adding the record brought the best model, a blend of three, to 44%, which is too close to the list to call. The years disagreed: the list was ahead in 2026 and slightly behind in 2025. When I handed the models the exact rain that fell, the best reached 63%. So the models can learn, but the rain forecast is too blurry to point to a corner. Six hours ahead, a forecast is still good at saying which storms are dangerous. Cities should keep a flood list, and use the forecast to decide when to open it.</p>
 </div>
-<figure class="wide"><img src="figure1.png" alt="Three grids of 100 squares. Best model with no flood record finds 34, the plain list finds 54, the best model with the flood record and exact rain finds 69">
-<figcaption><b>Figure 1. Out of every 100 floods in 2026, how many did each one find?</b> Each method picks 20% of corners to check in each storm. Picking at random would find 20. The model on the right also has the flood record, and it gets the rain measured by radar, which nobody has before a storm.</figcaption></figure>
+<figure class="wide"><img src="figure1.png" alt="Four grids of 100 squares. The best model with no flood record finds 34, the plain list finds 48, the best model with the record finds 44, and the best model with the record and exact rain finds 63">
+<figcaption><b>Figure 1. Out of every 100 floods in 2025 and 2026, how many did each one find?</b> Each method picks 20% of corners to check in each storm. Picking at random would find 20. The gap between the two in the middle could be chance. The one on the right also gets the rain measured by radar, which nobody has before a storm.</figcaption></figure>
 
 <div class="columns">
 <h2>Introduction</h2>
@@ -56,37 +56,59 @@ ol.refs { padding-left: 15pt; margin: 0; font-size: 7.9pt; line-height: 1.38; } 
 <p>I also wanted to know how early any of this works. Local governments in a UK study asked for 6 to 36 hours of warning.<sup>12</sup> So I tested what can be known six hours before the first rain.</p>
 
 <div class="box"><b class="t">What I found</b>
-<p><b>1.</b> Without a flood record, the models found 23 to 34% of floods. The plain list found 54%.</p>
-<p><b>2.</b> With the record, the models found 37 to 46%. They still did not pass the list.</p>
-<p><b>3.</b> With the exact rain, they found 61 to 69%. The weak link is the forecast.</p>
+<p><b>1.</b> Over two years, the plain list found 48% of floods. The best model without a flood record found 34%.</p>
+<p><b>2.</b> With the record, the best model found 44%. That is a tie. The list was ahead in 2026 and slightly behind in 2025.</p>
+<p><b>3.</b> With the exact rain, the best model found 63%. The weak link is the forecast.</p>
 <p><b>4.</b> Six hours ahead, a forecast can pick the dangerous storm. It cannot pick the corner.</p></div>
 
 <h2>Results</h2>
 <h3>Floods come back to the same places</h3>
 <p>I looked at 347 storms and 429 corners. A corner counts as flooded if water reached at least 4 inches. That happened 379 times.</p>
-<p>The first thing I noticed is how uneven it is. Ten storms caused 76% of the floods. The worst fifth of corners had 81% of them, and 272 corners never flooded at all (Figure 2). Eighteen corners flooded five or more times, and those few had a third of all the floods.</p>
+<p>The first thing I noticed is how uneven it is. Ten storms caused 76% of the floods. The worst fifth of corners had 81% of them, and 272 corners never flooded at all (Figure 2). Some of that is luck, because floods are rare. If every corner were equally risky, the top fifth would still end up with about 56%. Eighteen corners flooded five or more times, and those few had a third of all the floods.</p>
 <h3>How accurate were the models?</h3>
 <p>This needs a careful answer, because plain accuracy is a trap here. In 2026 only 1.6% of the cases were floods. A "model" that always says "dry" is right 98.4% of the time and never finds a single flood.</p>
 <p>So I scored it the way a city would use it. In each storm, every method picks 20% of the corners to check. Then I count how many of the real floods were on its list. Luck gets 20%.</p>
-<p>I gave the models three different amounts of information (Figure 3, Table 2).</p>
+<p>I ran the whole test twice. First the models learned from storms before 2025 and were graded on 2025. Then they learned from storms before 2026 and were graded on 2026.</p>
+<p>I gave the models three different amounts of information (Figure 3). Table 2 puts the two years side by side, and Table 3 has every score for 2026.</p>
 </div>
 <figure class="wide"><img src="figure2.png" alt="Map of New York City with a circle for each sensor sized by floods, next to curves showing floods concentrated in few storms and corners">
 <figcaption><b>Figure 2. Street floods are concentrated.</b> <b>a,</b> Each dot is a sensor away from the tide. Bigger circles flooded more often. <b>b,</b> Storms and corners lined up from worst to best. If floods were spread evenly, both lines would follow the dashed one.</figcaption></figure>
 <div class="columns">
-<p><b>Everything except the flood record.</b> The models saw the rain forecast, elevation, slope, the city's own flood map, building age, street width, trees, 311 calls and more, 35 facts in all. The best one, boosted trees, found 34% of floods. The worst found 23%, which is barely better than luck. A list of corners with the most 311 flood calls also found 34%, with no model at all.</p>
-<p><b>Everything plus the flood record.</b> Every model improved, by 10 to 24 points. The random forest did best at 46%, and a blend of three models got 47%.</p>
-<p><b>The plain list.</b> It found 54%, with no training and nothing but each corner's own past.</p>
-<p>I don't want to oversell that. The list clearly beat all the models that had no flood record. Against the models that had it, the lead is smaller. It holds up for the random forest (8 points, with a 95% range of 2 to 14), but against the blend (-4 to 21), boosted trees (-3 to 23) and the transformer (-1 to 27) it could be chance. The fair summary is that I could not find a model that beat the list.</p>
+<p><b>Everything except the flood record.</b> The models saw the rain forecast, elevation, slope, the city's own flood map, building age, street width, trees, 311 calls and more, 35 facts in all. The best one, boosted trees, found 34% of floods in both years. The worst, the random forest, found 21%, which is about the same as luck. A list of corners with the most 311 flood calls found 32%, with no model at all.</p>
+<p><b>Everything plus the flood record.</b> This helped almost every model. In 2026 they gained 10 to 24 points. In 2025 they gained less, because there were fewer past floods to learn from. The blend of three models did best, with 44% over both years.</p>
+<p><b>The plain list.</b> It found 48%, with no training and nothing but each corner's own past.</p>
+<h3>So who won?</h3>
+<p>Nobody, really. Over both years the list clearly beat every model that had no flood record. Against models that had the record, the lead over the blend (-5 to 16 points), boosted trees (-4 to 19) and the transformer (-1 to 22) could be chance. It did beat the weaker ones, like the random forest (2 to 11).</p>
+<p>The two years also disagree. In 2026 the list found 54% and the blend 47%. In 2025 the list found only 31%, and the blend and boosted trees both found 37%. I would not trust either year alone. One storm caused 61 of the 83 floods in 2025, and four storms caused two thirds of the 239 in 2026.</p>
+<p>The score matters too. My score asks which corners to check inside one storm. If you instead flag the riskiest 5% of all cases in a whole year, boosted trees with the record found 29% of the 2026 floods and the list found 21%. In 2025 it was 47% against 11%. That makes sense, because the models see the forecast and the list does not know a storm is coming.</p>
+<h3>What the list cannot see</h3>
+<p>The list has one big blind spot. In 2026 it caught 130 of the 160 floods at corners that had flooded before. It caught none of the 79 at corners that had never flooded. That is also why it struggled in 2025. Many sensors were new, and 57 of the 83 floods that year were a corner's first.</p>
 
 </div>
-<figure class="wide"><img src="figure3.png" alt="Dot chart of eight models at three information levels compared with the list at 54 percent">
-<figcaption><b>Figure 3. More information helps every model, and two pieces matter most.</b> Each row is one model. Open dots have no flood record. Light dots add it. Dark dots add the rain that actually fell. The orange line is the plain list, which uses only the record.</figcaption></figure>
+<div class="table"><p class="caption"><b>Table 2. Two years, two answers.</b> Floods found by checking 20% of corners. There were 83 floods in 2025 and 239 in 2026.</p>
+<table><thead><tr><th>Method</th><th>2025</th><th>2026</th><th>Both</th><th>95% range, both</th></tr></thead><tbody>
+<tr class="group"><td colspan="5">Simple lists</td></tr>
+<tr class="list"><td>Past floods</td><td>31%</td><td>54%</td><td>48%</td><td>39 to 61%</td></tr>
+<tr><td>311 flood calls</td><td>24%</td><td>34%</td><td>32%</td><td>26 to 39%</td></tr>
+<tr class="group"><td colspan="5">Models, no record</td></tr>
+<tr><td>Boosted trees</td><td>34%</td><td>34%</td><td>34%</td><td>28 to 42%</td></tr>
+<tr><td>Blend of three</td><td>34%</td><td>33%</td><td>33%</td><td>27 to 39%</td></tr>
+<tr class="group"><td colspan="5">Models with the record</td></tr>
+<tr><td>Blend of three</td><td>37%</td><td>47%</td><td>44%</td><td>38 to 52%</td></tr>
+<tr><td>Boosted trees</td><td>37%</td><td>44%</td><td>42%</td><td>35 to 52%</td></tr>
+<tr><td>Random forest</td><td>27%</td><td>46%</td><td>41%</td><td>29 to 57%</td></tr>
+<tr><td>Transformer</td><td>34%</td><td>42%</td><td>40%</td><td>33 to 48%</td></tr>
+<tr class="group"><td colspan="5">With record and exact rain</td></tr>
+<tr><td>Blend of three</td><td>49%</td><td>68%</td><td>63%</td><td>55 to 77%</td></tr>
+<tr><td>Random forest</td><td>46%</td><td>69%</td><td>63%</td><td>53 to 79%</td></tr></tbody></table></div>
+<figure class="wide"><img src="figure3.png" alt="Dot charts for 2025 and 2026 of eight models at three information levels, compared with the plain list at 31 and 54 percent">
+<figcaption><b>Figure 3. More information helps almost every model, and two pieces matter most.</b> Each row is one model. Open dots have no flood record. Light dots add it. Dark dots add the rain that actually fell. The orange line is the plain list, which uses only the record. The list looks strong in 2026 and average in 2025.</figcaption></figure>
 
 <div class="columns">
 <h3>The models are fine. The forecast is blurry.</h3>
 <p>This was the most interesting part for me. Maybe the models were just bad? To check, I gave them the flood record and the rain that radar measured during each storm. No city can have that ahead of time, so treat it as a ceiling.</p>
-<p>Every model jumped past the list, to 61 to 69%. So they do learn how rain turns into a flood. What they lack before a storm is knowing which blocks the heavy rain will hit. At a single corner, the forecast and the radar only loosely agreed on the heaviest hour (a correlation of 0.37, where 1 is perfect).</p>
-<p>Simple still did well here too. Multiplying the list by the measured rain, one line of math, found 63%.</p>
+<p>Every model jumped past the list in both years. They found 61 to 69% in 2026, against 54% for the list, and 37 to 51% in 2025, against 31%. This is the result I trust most, because it showed up twice. So they do learn how rain turns into a flood. What they lack before a storm is knowing which blocks the heavy rain will hit. At a single corner, the forecast and the radar only loosely agreed on the heaviest hour (a correlation of 0.37, where 1 is perfect).</p>
+<p>Simple still did well here too. Multiplying the list by the measured rain, one line of math, found 63% in 2026.</p>
 <h3>One storm, two lists</h3>
 <p>Averages hide what this looks like on a street, so here is one storm. August 20 was tied for the most floods of any storm in 2026. There were 391 working sensors, so each method got 78 checks.</p>
 <p>The list caught 27 of the 43 floods. The best model without a flood record caught 19 (Figure 4). You can see where the model goes wrong. It spent 28 checks on Manhattan and the Bronx, where only 3 corners flooded. It also missed 12 floods in Queens, and 11 of those corners had flooded before.</p>
@@ -113,32 +135,34 @@ ol.refs { padding-left: 15pt; margin: 0; font-size: 7.9pt; line-height: 1.38; } 
 <p>If measured rain is so powerful, why not just watch the radar? I tried it. I replayed the storms in 15-minute steps using only what the radar would have shown at that moment. It was too late. At a setting that allowed 20 wrong flags for each right one, it flagged 41% of floods at all and 17% before the water started to rise. The typical flag came 5 minutes after. Streets flood fast.</p>
 
 <h3>The list has to stay current</h3>
-<p>I changed one choice at a time to see if the 54% was a fluke (Table 1). It mostly held. The change that hurt most, apart from checking fewer corners, was freezing the list at the end of 2025. That dropped it to 45%. An old list goes stale.</p>
-<div class="table"><p class="caption"><b>Table 1. Does the list hold up?</b> Floods found in 2026 when one choice changes.</p>
+<p>I changed one choice at a time to see if the 54% in 2026 was a fluke (Table 1). Most choices did not matter much. The year did: the same list found 31% in 2025. Freezing the list at the end of 2025 also hurt, and dropped it to 45%. An old list goes stale.</p>
+<div class="table"><p class="caption"><b>Table 1. Does the list hold up?</b> Floods found when one choice changes. All rows are 2026 except the second.</p>
 <table><thead><tr><th>Change</th><th>Found</th></tr></thead><tbody>
 <tr class="list"><td>Main version</td><td>54%</td></tr>
-<tr><td>Check 5% of corners</td><td>19%</td></tr><tr><td>Check 10% of corners</td><td>32%</td></tr><tr><td>Check 30% of corners</td><td>67%</td></tr>
+<tr><td>Test on 2025 instead</td><td>31%</td></tr><tr><td>Check 5% of corners</td><td>19%</td></tr><tr><td>Check 10% of corners</td><td>32%</td></tr><tr><td>Check 30% of corners</td><td>67%</td></tr>
 <tr><td>Count floods of 2 inches or more</td><td>50%</td></tr><tr><td>Count floods of 6 inches or more</td><td>65%</td></tr><tr><td>Count floods of 12 inches or more</td><td>58%</td></tr>
 <tr><td>Leave out any one of the 5 biggest storms</td><td>50 to 59%</td></tr>
 <tr><td>Corners with 50 or more past storms</td><td>65%</td></tr><tr><td>Corners with fewer than 50</td><td>49%</td></tr>
 <tr><td>Stop updating at the end of 2025</td><td>45%</td></tr></tbody></table></div>
 
 <h2>Discussion</h2>
-<p>Why does a list do so well? A corner that floods has a reason. It could be a low spot, a small pipe, or a drain that keeps clogging with leaves. The public data I had describes those reasons badly. A past flood sums them all up at once. It doesn't tell you why the corner floods, but it tells you that it does.</p>
-<p>This doesn't mean machine learning can't work here. My models had fewer than 400 floods to learn from, and nobody gave me pipe sizes or drain cleaning records. City engineers have those. The exact-rain test also shows the models have room to grow if forecasts get sharper. A review of this field says the same thing: where, when and how hard a street flood hits is still very uncertain.<sup>15</sup></p>
-<p>What I would tell a city comes down to three steps.</p>
+<p>Why does something so simple keep up? A corner that floods has a reason. It could be a low spot, a small pipe, or a drain that keeps clogging with leaves. The public data I had describes those reasons badly. A past flood sums them all up at once. It doesn't tell you why the corner floods, but it tells you that it does.</p>
+<p>This doesn't mean machine learning can't work here. My models had only 57 floods to learn from in the 2025 test and 140 in the 2026 test, and nobody gave me pipe sizes or drain cleaning records. City engineers have those. I also did not search hard for the best settings, so a better tuned model might pull ahead. The exact-rain test also shows the models have room to grow if forecasts get sharper. A review of this field says the same thing: where, when and how hard a street flood hits is still very uncertain.<sup>15</sup></p>
+<p>What I would tell a city comes down to four steps.</p>
 <div class="box"><b class="t">For a city with no sensors and no model</b>
 <p><b>Write it down.</b> Every time a street floods, record the corner, date and depth.</p>
 <p><b>Keep it current.</b> Update the list after every storm. A one-year-old list did worse.</p>
+<p><b>Save some checks for new places.</b> In 2026 the list never caught a corner's first flood.</p>
 <p><b>Let the forecast pick the day.</b> When the six-hour forecast shows a very heavy hour, open the list and start at the top.</p></div>
 <p>And if a company offers a flood prediction model, I would ask one question first. How much better is it than our own list? If they can't answer that, the city isn't ready to buy it.</p>
 <p>There is also a fairness issue. A list only knows the places somebody measured or reported. In my data, 311 calls did much worse than measured floods, and we know that some neighborhoods call less.<sup>2</sup> A city that builds its list only from complaints could keep skipping the same streets. A few sensors in quiet, low-lying areas would help fix that.</p>
 
 <h3>Limits</h3>
-<p>This is one city, and 2026 had only 18 storms that flooded a sensor. Four of them caused two thirds of that year's floods. That is why the ranges in Table 2 are wide.</p>
+<p>This is one city and two test years. Only 28 storms flooded a sensor in those years, and a few of them caused most of the floods. That is why the ranges in Tables 2 and 3 are wide.</p>
+<p>Two details use a little information a city would not have. A corner only counts in a storm if it really got 0.2 inches of rain, which kept 97% of working corners in the 2026 storms that flooded. And in the main test, the forecast was added up over the hours when it really rained. That second one helps the models and does nothing for the list.</p>
 <p>FloodNet puts many sensors where flooding is expected, so these rates don't describe every street in New York. A broken sensor can also look like a dry street.</p>
 <p>In the six-hour test, I count back from when the rain really began. A forecaster wouldn't know that time exactly. The test also only includes storms that did bring rain. Forecast runs take time to publish, so the newest run might reach a city a bit less than six hours ahead. The 12-hour version avoids that problem and scored 0.83.</p>
-<p>Finally, I tried a lot of methods on the same 2026 storms. The real test is the next year of rain.</p>
+<p>Finally, I tried a lot of methods on the same storms. The real test is the next year of rain.</p>
 
 <h2>Methods</h2>
 <h3>Floods and storms</h3>
@@ -146,7 +170,7 @@ ol.refs { padding-left: 15pt; margin: 0; font-size: 7.9pt; line-height: 1.38; } 
 <h3>The list</h3>
 <p>Before each storm, every corner gets a score: (past floods + 0.3) / (past storms + 30). The extra numbers stop a brand new sensor with one flood from jumping to the top. Only earlier storms count.</p>
 <h3>The models</h3>
-<p>I used logistic regression, boosted trees, a random forest,<sup>16</sup> a nearest-neighbor model that looks for similar corners, a plain neural network, a recurrent network (GRU) and a small transformer. The blend averages the rankings of boosted trees, logistic regression and the transformer. All of them trained on storms before 2026 and were tested on 2026. Forecast rain in this test came from runs issued at least two hours before each storm.</p>
+<p>I used logistic regression, boosted trees, a random forest,<sup>16</sup> a nearest-neighbor model that looks for similar corners, a plain neural network, a recurrent network (GRU) and a small transformer. The blend averages the rankings of boosted trees, logistic regression and the transformer. For the 2025 test they trained on storms before 2025, and for the 2026 test on storms before 2026, with the same settings. Forecast rain in this test came from runs issued at least two hours before each storm.</p>
 <h3>Rain</h3>
 <p>Forecasts are archived runs of HRRR, the hourly model run by NOAA.<sup>17</sup> For the six-hour test I took one run from at least 6 hours before the first rain and one from at least 12, and always used an 18-hour window so the storm's real length was not given away. I added 16 measures of the air and ground, official flood watches and predicted tides. This test trained on earlier storms and scored later ones across five periods from 2024 to 2026. Measured rain is NOAA's MRMS radar product, on a grid of about 1 km.<sup>18</sup></p>
 <h3>Ranges</h3>
@@ -177,7 +201,7 @@ ol.refs { padding-left: 15pt; margin: 0; font-size: 7.9pt; line-height: 1.38; } 
 <li>Zhang, J., et al., Multi-Radar Multi-Sensor (MRMS) quantitative precipitation estimation: Initial operating capabilities, Bulletin of the American Meteorological Society, 97.4, 621–638, 2016. <a href="https://doi.org/10.1175/BAMS-D-14-00174.1">https://doi.org/10.1175/BAMS-D-14-00174.1</a></li>
 </ol>
 </div>
-<div class="table"><p class="caption"><b>Table 2. The full scores for 2026</b> (239 floods at 14,782 corner-storm pairs). "Floods found" is the share found by checking 20% of corners in each storm. AUC is how often a flood gets ranked above a dry case: 0.50 is a coin flip and 1.00 is perfect. The last two columns flag the riskiest 5% of all pairs across the year.</p>
+<div class="table"><p class="caption"><b>Table 3. The full scores for 2026</b> (239 floods at 14,782 corner-storm pairs). "Floods found" is the share found by checking 20% of corners in each storm. AUC is how often a flood gets ranked above a dry case: 0.50 is a coin flip and 1.00 is perfect. The last two columns flag the riskiest 5% of all pairs across the year.</p>
 <table><thead><tr><th>Method</th><th>Floods found</th><th>95% range</th><th>AUC</th><th>Floods found by top 5% flags</th><th>Flags that were right</th></tr></thead><tbody>
 <tr class="group"><td colspan="6">Simple lists</td></tr>
 <tr class="list"><td>List of past floods</td><td>54%</td><td>42 to 68%</td><td>0.76</td><td>21%</td><td>7%</td></tr>

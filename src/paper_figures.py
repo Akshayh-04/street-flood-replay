@@ -5,6 +5,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from year_test import both_years
 
 INK, QUIET, PALE = "#17242d", "#8b99a3", "#dfe6ea"
 LIST, MODEL, BEST = "#e2572b", "#86b6d6", "#0f5e96"
@@ -33,25 +34,23 @@ def draw_city(axis):
 
 
 def out_of_100():
-    """Figure 1: one square for each flood out of 100."""
-    results = pd.read_pickle("data/clean/history_test.pkl")
-    share = {}
-    for version in ("no history", "best case"):
-        share[version] = results.loc[results["version"] == version, "in_storm"].max()
-    share["list"] = results.loc[results["model"] == "LIST past floods", "in_storm"].iloc[0]
-    panels = (("no history", MODEL, "Best model,\nno flood record"), ("list", LIST, "Plain list of\npast floods"),
-              ("best case", BEST, "Best model, if it knew\nthe exact rain"))
-    figure, axes = plt.subplots(1, 3, figsize=(7.1, 2.9))
+    """Figure 1: one square for each flood out of 100, over both test years."""
+    pairs = both_years()
+    floods = pairs.iloc[0]["all25"].sum() + pairs.iloc[0]["all26"].sum()
+    pairs["share"] = [(row["caught25"].sum() + row["caught26"].sum()) / floods for _, row in pairs.iterrows()]
+    panels = (("no history", MODEL, "Best model,\nno flood\nrecord"), ("list", LIST, "Plain list\nof past\nfloods"),
+              ("with history", MODEL, "Best model,\nwith the\nrecord"), ("best case", BEST, "Best model,\nrecord and\nexact rain"))
+    figure, axes = plt.subplots(1, 4, figsize=(7.1, 2.4))
     for axis, (key, color, title) in zip(axes, panels):
-        found = round(share[key] * 100)
+        found = round(pairs.loc[pairs["version"] == key, "share"].max() * 100)
         for number in range(100):
             row, column = divmod(number, 10)
             axis.add_patch(plt.Rectangle((column, 9 - row), 0.84, 0.84, color=color if number < found else PALE, lw=0))
         axis.set(xlim=(0, 10), ylim=(0, 15), aspect="equal")
         axis.axis("off")
-        axis.text(0, 14.6, str(found), fontsize=25, weight="bold", color=color, va="top")
-        axis.text(4.0, 14.1, title, fontsize=8.5, va="top", linespacing=1.3)
-    figure.subplots_adjust(wspace=0.18)
+        axis.text(0, 14.6, str(found), fontsize=23, weight="bold", color=color, va="top")
+        axis.text(4.6, 14.4, title, fontsize=7.8, va="top", linespacing=1.25)
+    figure.subplots_adjust(wspace=0.16)
     save(figure, 1)
 
 
@@ -83,29 +82,33 @@ def where():
 
 
 def models():
-    """Figure 3: every model with three amounts of information."""
-    results = pd.read_pickle("data/clean/history_test.pkl")
-    scores = results[results["version"] != "list"].pivot(index="model", columns="version", values="in_storm") * 100
-    target = results.loc[results["model"] == "LIST past floods", "in_storm"].iloc[0] * 100
-    scores = scores.sort_values("with history")
-    figure, axis = plt.subplots(figsize=(7.1, 3.5))
-    axis.plot([target, target], [-0.5, len(scores) - 0.5], color=LIST, lw=3, zorder=0)
-    axis.plot([20, 20], [-0.5, len(scores) - 0.5], color=QUIET, lw=0.9, ls=":")
-    top = len(scores) - 0.35
-    axis.text(target, top, f"plain list: {target:.0f}%", color=LIST, weight="bold", ha="center")
-    axis.text(20, top, "luck: 20%", color="#66757f", ha="center", fontsize=8)
-    for place, (name, row) in enumerate(scores.iterrows()):
-        axis.plot([row["no history"], row["best case"]], [place, place], color=PALE, lw=4, solid_capstyle="round", zorder=1)
-        for version, face, edge in (("no history", "white", BEST), ("with history", MODEL, MODEL), ("best case", BEST, BEST)):
-            axis.scatter(row[version], place, s=62, color=face, ec=edge, lw=1.4, zorder=3)
-            axis.text(row[version], place + 0.27, f"{row[version]:.0f}", ha="center", fontsize=7.5)
-    handles = [axis.scatter([], [], s=50, color=face, ec=edge, lw=1.4, label=label) for face, edge, label in
+    """Figure 3: every model with three amounts of information, in each test year."""
+    pairs = both_years()
+    base = pairs[pairs["model"] == "LIST past floods"].iloc[0]
+    results = pairs[pairs["version"] != "list"].copy()
+    for year in ("25", "26"):
+        results["share" + year] = [caught.sum() / base["all" + year].sum() * 100 for caught in results["caught" + year]]
+    order = results[results["version"] == "with history"].set_index("model")["share26"].sort_values().index
+    figure, axes = plt.subplots(1, 2, figsize=(7.1, 3.6), sharey=True)
+    for axis, year in zip(axes, ("25", "26")):
+        scores = results.pivot(index="model", columns="version", values="share" + year).loc[order]
+        target = base["caught" + year].sum() / base["all" + year].sum() * 100
+        axis.plot([target, target], [-0.5, len(scores) - 0.4], color=LIST, lw=3, zorder=0)
+        axis.plot([20, 20], [-0.5, len(scores) - 0.4], color=QUIET, lw=0.9, ls=":")
+        axis.text(target, len(scores) - 0.3, f"plain list: {target:.0f}%", color=LIST, weight="bold", ha="center", fontsize=8.5)
+        for place, (name, row) in enumerate(scores.iterrows()):
+            axis.plot([row.min(), row.max()], [place, place], color=PALE, lw=4, solid_capstyle="round", zorder=1)
+            for version, face, edge in (("no history", "white", BEST), ("with history", MODEL, MODEL), ("best case", BEST, BEST)):
+                axis.scatter(row[version], place, s=42, color=face, ec=edge, lw=1.3, zorder=3)
+        axis.set_title(f"20{year}, {base['all' + year].sum()} floods", loc="left", fontsize=9.5, weight="bold", pad=12)
+        axis.set_yticks(range(len(scores)), [NAMES[name] for name in scores.index])
+        axis.tick_params(axis="y", length=0)
+        axis.spines["left"].set_visible(False)
+        axis.set(xlabel="Floods found by checking 20% of corners (%)", xlim=(14, 74), ylim=(-0.5, len(scores) + 0.1))
+    handles = [axes[0].scatter([], [], s=42, color=face, ec=edge, lw=1.3, label=label) for face, edge, label in
                (("white", BEST, "no flood record"), (MODEL, MODEL, "with flood record"), (BEST, BEST, "with flood record and the exact rain"))]
-    axis.legend(handles=handles, frameon=False, ncol=3, loc="upper center", bbox_to_anchor=(0.45, -0.17), handletextpad=0.1, fontsize=8.5)
-    axis.set_yticks(range(len(scores)), [NAMES[name] for name in scores.index])
-    axis.tick_params(axis="y", length=0)
-    axis.spines["left"].set_visible(False)
-    axis.set(xlabel="Floods found in 2026 by checking 20% of corners (%)", xlim=(14, 76), ylim=(-0.5, len(scores)))
+    figure.legend(handles=handles, frameon=False, ncol=3, loc="lower center", bbox_to_anchor=(0.5, -0.14), handletextpad=0.1, fontsize=8.5)
+    figure.subplots_adjust(wspace=0.08)
     save(figure, 3)
 
 
