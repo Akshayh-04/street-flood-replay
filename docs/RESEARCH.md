@@ -299,6 +299,16 @@ Not fully. The same models and settings, trained before 2025 and tested on 2025.
 - **Leak check.** Trained on shuffled answers, the models found 21 to 30%, near luck.
 - **Small peeks.** Corners needed 0.2 inches of real rain to count (97% kept in 2026 flood storms). The main test adds up the forecast over the storm's true length, which helps the models.
 
+## Ninth pass: a full audit
+Code: `src/audit.py`, `src/tuning_test.py`.
+
+- **Rebuilt from raw files with separate code.** Same 347 storms, 429 corners and 379 floods. Every flood label and flood history matched. 13 of about 34,000 pairs differed, at the edge of the 0.2 inch rule, and none held a flood.
+- **Times line up.** Rain is heaviest in the same hour that floods start.
+- **Tuning did not break the tie.** 51 setups, picked on the two years before each test year: 43% against 48% for the list.
+- **The list's formula is not special.** Six versions found 49 to 52% over both years.
+- **Ranges were too narrow.** Redrawing corners as well as storms, the list's lead over the best model with no record is -1 to 31 points. Likely, not proven. The exact-rain result still holds for the blend (4 to 29 points ahead of the list).
+- **Fixed:** "clearly beat" is gone from the paper, and 36 checks per flood is now 37.
+
 ## Is a live map useful? The critical view
 **For:** emergency managers do use live flood data. Drivers face real danger: over 60% of US flash flood deaths from 1996 to 2014 involved vehicles.
 

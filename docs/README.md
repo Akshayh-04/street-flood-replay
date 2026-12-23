@@ -23,6 +23,8 @@
     .venv/bin/python src/history_test.py       # models with and without the flood record
     .venv/bin/python src/year_test.py          # the same test on 2025, plus both years together
     .venv/bin/python src/paper_checks.py       # extra checks for the paper
+    .venv/bin/python src/audit.py              # rebuilds the main numbers from raw data with separate code
+    .venv/bin/python src/tuning_test.py        # do better settings beat the list? about 30 seconds
     .venv/bin/python src/more_checks.py        # other years, luck, bad labels, nearby sensors
     .venv/bin/python src/paper_figures.py
     .venv/bin/python src/export_site.py       # data for the web page

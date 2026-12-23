@@ -78,7 +78,10 @@ ol.refs { padding-left: 15pt; margin: 0; font-size: 7.9pt; line-height: 1.38; } 
 <p><b>Everything plus the flood record.</b> This helped almost every model. In 2026 they gained 10 to 24 points. In 2025 they gained less, because there were fewer past floods to learn from. The blend of three models did best, with 44% over both years.</p>
 <p><b>The plain list.</b> It found 48%, with no training and nothing but each corner's own past.</p>
 <h3>So who won?</h3>
-<p>Nobody, really. Over both years the list clearly beat every model that had no flood record. Against models that had the record, the lead over the blend (-5 to 16 points), boosted trees (-4 to 19) and the transformer (-1 to 22) could be chance. It did beat the weaker ones, like the random forest (2 to 11).</p>
+<p>Nobody, really. The list finished ahead of every model that had no flood record, by 14 points or more. Against the best models that had the record, its lead was 4 to 8 points. The lead over the blend (-5 to 16 points), boosted trees (-4 to 19) and the transformer (-1 to 22) could be chance.</p>
+<p>Even those ranges are a bit too narrow. The same corners show up in storm after storm, and one bad corner can help the list many times. When I redrew corners as well as storms, the lead over the best model with no record ran from -1 to 31 points. So I would call that lead likely, and I would not call it proven.</p>
+<h3>Were the models set up badly?</h3>
+<p>I worried that the list only kept up because I tuned the models poorly. So I tried 51 setups of logistic regression, boosted trees and random forests. For each test year, I picked the setup that did best on the two years before it, then graded it once. The tuned models found 43% of floods over both years, against 48% for the list. Across all 51, the middle score was 42%. The best was 51%, and I could only have known to pick that one by looking at the answers.</p>
 <p>The two years also disagree. In 2026 the list found 54% and the blend 47%. In 2025 the list found only 31%, and the blend and boosted trees both found 37%. I would not trust either year alone. One storm caused 61 of the 83 floods in 2025, and four storms caused two thirds of the 239 in 2026.</p>
 <p>The score matters too. My score asks which corners to check inside one storm. If you instead flag the riskiest 5% of all cases in a whole year, boosted trees with the record found 29% of the 2026 floods and the list found 21%. In 2025 it was 47% against 11%. That makes sense, because the models see the forecast and the list does not know a storm is coming.</p>
 <h3>What the list cannot see</h3>
@@ -128,14 +131,14 @@ ol.refs { padding-left: 15pt; margin: 0; font-size: 7.9pt; line-height: 1.38; } 
 <p>Where the forecast helps is timing. The list knows where, and the forecast knows when. Multiplying them found 33% of floods in the riskiest 5% of cases, compared with 22% for the list alone. That was the best of 25 combinations I tried, so some of the gain is probably luck. Using only forecasts from 12 or more hours ahead, the gain shrank to 4 points and could be chance.</p>
 
 <h3>What would this do for a real crew?</h3>
-<p>Say a city acts on the 20% of storms with the biggest six-hour forecast and checks the top 20% of its list each time. From 2024 on, crews would have reached 34% of all floods, about one flood for every 13 checks. If they went out in every storm, they would reach 49%, but it would take 36 checks to find each one.</p>
+<p>Say a city acts on the 20% of storms with the biggest six-hour forecast and checks the top 20% of its list each time. From 2024 on, crews would have reached 34% of all floods, about one flood for every 13 checks. If they went out in every storm, they would reach 49%, but it would take 37 checks to find each one.</p>
 <p>I think that is useful, and it is also far from solved. Two out of three floods would still be missed.</p>
 
 <h3>What about a live radar map?</h3>
 <p>If measured rain is so powerful, why not just watch the radar? I tried it. I replayed the storms in 15-minute steps using only what the radar would have shown at that moment. It was too late. At a setting that allowed 20 wrong flags for each right one, it flagged 41% of floods at all and 17% before the water started to rise. The typical flag came 5 minutes after. Streets flood fast.</p>
 
 <h3>The list has to stay current</h3>
-<p>I changed one choice at a time to see if the 54% in 2026 was a fluke (Table 1). Most choices did not matter much. The year did: the same list found 31% in 2025. Freezing the list at the end of 2025 also hurt, and dropped it to 45%. An old list goes stale.</p>
+<p>I changed one choice at a time to see if the 54% in 2026 was a fluke (Table 1). Most choices did not matter much. The year did: the same list found 31% in 2025. Freezing the list at the end of 2025 also hurt, and dropped it to 45%. An old list goes stale. The exact formula matters less. Six versions of it found 49 to 52% over both years, and 33 to 38% in 2025.</p>
 <div class="table"><p class="caption"><b>Table 1. Does the list hold up?</b> Floods found when one choice changes. All rows are 2026 except the second.</p>
 <table><thead><tr><th>Change</th><th>Found</th></tr></thead><tbody>
 <tr class="list"><td>Main version</td><td>54%</td></tr>
@@ -147,7 +150,7 @@ ol.refs { padding-left: 15pt; margin: 0; font-size: 7.9pt; line-height: 1.38; } 
 
 <h2>Discussion</h2>
 <p>Why does something so simple keep up? A corner that floods has a reason. It could be a low spot, a small pipe, or a drain that keeps clogging with leaves. The public data I had describes those reasons badly. A past flood sums them all up at once. It doesn't tell you why the corner floods, but it tells you that it does.</p>
-<p>This doesn't mean machine learning can't work here. My models had only 57 floods to learn from in the 2025 test and 140 in the 2026 test, and nobody gave me pipe sizes or drain cleaning records. City engineers have those. I also did not search hard for the best settings, so a better tuned model might pull ahead. The exact-rain test also shows the models have room to grow if forecasts get sharper. A review of this field says the same thing: where, when and how hard a street flood hits is still very uncertain.<sup>15</sup></p>
+<p>This doesn't mean machine learning can't work here. My models had only 57 floods to learn from in the 2025 test and 140 in the 2026 test, and nobody gave me pipe sizes or drain cleaning records. City engineers have those. My search for better settings did not change the result, but I did not tune the neural networks. The exact-rain test also shows the models have room to grow if forecasts get sharper. A review of this field says the same thing: where, when and how hard a street flood hits is still very uncertain.<sup>15</sup></p>
 <p>What I would tell a city comes down to four steps.</p>
 <div class="box"><b class="t">For a city with no sensors and no model</b>
 <p><b>Write it down.</b> Every time a street floods, record the corner, date and depth.</p>
@@ -174,7 +177,7 @@ ol.refs { padding-left: 15pt; margin: 0; font-size: 7.9pt; line-height: 1.38; } 
 <h3>Rain</h3>
 <p>Forecasts are archived runs of HRRR, the hourly model run by NOAA.<sup>17</sup> For the six-hour test I took one run from at least 6 hours before the first rain and one from at least 12, and always used an 18-hour window so the storm's real length was not given away. I added 16 measures of the air and ground, official flood watches and predicted tides. This test trained on earlier storms and scored later ones across five periods from 2024 to 2026. Measured rain is NOAA's MRMS radar product, on a grid of about 1 km.<sup>18</sup></p>
 <h3>Ranges</h3>
-<p>Corners in the same storm are not independent. To get the 95% ranges I redrew whole storms 3,000 times and scored each draw.</p>
+<p>Corners in the same storm are not independent. To get the 95% ranges I redrew whole storms 3,000 times and scored each draw. This treats the corners as fixed. Redrawing corners too makes the ranges wider, as I note in the results.</p>
 
 <h2>Data and code</h2>
 <p>All the data are public. Floods, 311 calls and city records are from NYC Open Data. Forecasts and radar are from NOAA. Station rain and flood watches are from the Iowa Environmental Mesonet, and elevation is from USGS. The code, results and an interactive replay of three storms are at <a href="https://github.com/Akshayh-04/street-flood-replay">github.com/Akshayh-04/street-flood-replay</a>.</p>
